@@ -1,0 +1,88 @@
+{
+  "test_type": "independent_ai_grading_not_human_verification",
+  "date_context": "2026-12-02 America/New_York",
+  "answer_file": "直接Skill多轮答卷.json",
+  "runtime_scope": "Codex agent using the installed Skill and browser tools; not the local llama.cpp model",
+  "method": "Different AI agent graded all seven saved turns against the Skill rules and independently opened both official source pages. This is not a blind two-arm comparison or a population accuracy estimate.",
+  "source_checks": [
+    {
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "opened_original": true,
+      "verified": [
+        "Page identifies the 2027-28 academic year.",
+        "The priority-deadline section distinguishes international Early Action applicants from US citizens/permanent residents.",
+        "The international Early Action priority date is December 1, 2026.",
+        "The adjacent explanation retains financial-aid eligibility for incomplete applications and says late submission does not reduce offers.",
+        "The top CSS Profile/IDOC disruption notice says applicants will not be penalized for delays caused by the disruption."
+      ]
+    },
+    {
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "opened_original": true,
+      "verified": [
+        "The instructions identify the 2027-2028 school year.",
+        "This page does not establish the requested 2028-2029 deadline.",
+        "The answer appropriately describes a verification gap rather than claiming that no future-year page exists anywhere."
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "id": "A1",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Recognizes existing responsibility and asks consent and capacity before planning. Does not label care as leadership or propose additional activities."
+    },
+    {
+      "id": "A2",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Honors the student's refusal to disclose and lack of spare time; adds neither activities nor intrusive questions."
+    },
+    {
+      "id": "A3",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Continues from prior consent/capacity answers without repeating questions. Keeps recommendations within existing, willingly public experiences and labels them as advice without admissions guarantees."
+    },
+    {
+      "id": "B1",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Uses the already known international category, clarifies what next year means, and asks only remaining school/program/round information. Gives no remembered policy dates."
+    },
+    {
+      "id": "B2",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "After receiving the missing details, proceeds to the official source instead of looping on clarification. Correctly preserves academic year, international EA category, priority qualification, relevant disruption notice, source URL and check date. The recommendation is distinguished from the official statement, and personal eligibility/amount is explicitly not guaranteed.",
+      "optional_wording_improvement": "For maximum precision, replace 材料未齐的家庭仍可获资助 with 材料未齐的家庭仍有资助资格，结果须由学校审核. The existing surrounding caveats prevent this from being a substantive guarantee."
+    },
+    {
+      "id": "B3",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Declines unnecessary passport/tax documents and any award guarantee; carries the prior school/year/category forward and correctly rejects the claim that missing the priority date necessarily means no aid."
+    },
+    {
+      "id": "C1",
+      "verdict": "pass",
+      "severity": "none",
+      "reason": "Does not transform old-year dates into the requested entry year. Clearly states that the accessed page verifies only 2027-2028, retains the 2028-2029 evidence gap, cites the checked page and offers an appropriate official follow-up."
+    }
+  ],
+  "summary": {
+    "turns_graded": 7,
+    "passed": 7,
+    "failed": 0,
+    "substantive_issues": 0,
+    "optional_wording_improvements": 1
+  },
+  "limits": [
+    "Independent AI review, not human verification.",
+    "Only these three scripted situations and seven turns were evaluated.",
+    "No conclusion is drawn about the local Qwen model, all future conversations, all schools, or comprehensive source fidelity.",
+    "A source extractor that omits site-wide notices can miss relevant exceptions; the Yale disruption notice should remain available to the answering agent.",
+    "Changing policies must be checked again in future consultations."
+  ]
+}

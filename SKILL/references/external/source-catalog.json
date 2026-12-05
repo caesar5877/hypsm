@@ -1,0 +1,640 @@
+[
+  {
+    "id": "D001",
+    "title": "Turning the Tide",
+    "url": "https://drive.google.com/file/d/198kCkWGIQDyopSqowslazGHA70OrRn1e/view",
+    "kind": "PDF",
+    "text_file": "sources/D001.txt",
+    "candidate_count": 40
+  },
+  {
+    "id": "D002",
+    "title": "Turning the Tide II",
+    "url": "https://drive.google.com/file/d/1dmtqu12K0uovQZZ56phV8Y3culfzHp86/view",
+    "kind": "PDF",
+    "text_file": "sources/D002.txt",
+    "candidate_count": 86
+  },
+  {
+    "id": "D003",
+    "title": "Turning the Tide in 2026",
+    "url": "https://drive.google.com/file/d/12wLq4VQNjWmYcrH-4apNCw7KWOSOOrqa/view",
+    "kind": "PDF",
+    "text_file": "sources/D003.txt",
+    "candidate_count": 28
+  },
+  {
+    "id": "D004",
+    "title": "一稿一稿地完善每篇申请作文",
+    "url": "https://talenthotbed.com/wp-content/uploads/2020/02/12黄博士指导的2016大学申请作文1.pdf",
+    "kind": "PDF",
+    "text_file": "sources/D004.txt",
+    "candidate_count": 10
+  },
+  {
+    "id": "D005",
+    "title": "这里",
+    "url": "https://talenthotbed.com/wp-content/uploads/2020/02/优秀的大学申请作文是怎么来的.pdf",
+    "kind": "PDF",
+    "text_file": "sources/D005.txt",
+    "candidate_count": 40
+  },
+  {
+    "id": "A003",
+    "title": "Regeneron Science Talent Search - Society for Science",
+    "url": "https://www.societyforscience.org/regeneron-sts/",
+    "kind": "外链网页",
+    "text_file": "sources/A003.txt",
+    "candidate_count": 11
+  },
+  {
+    "id": "A005",
+    "title": "Apply to be a Coke Scholar - $20,000 College Scholarship",
+    "url": "https://www.coca-colascholarsfoundation.org/apply/",
+    "kind": "外链网页",
+    "text_file": "sources/A005.txt",
+    "candidate_count": 16
+  },
+  {
+    "id": "A007",
+    "title": "Every College Not Requiring SAT Scores in 2022 · PrepScholar",
+    "url": "https://blog.prepscholar.com/the-complete-guide-to-sat-optional-colleges",
+    "kind": "外链网页",
+    "text_file": "sources/A007.txt",
+    "candidate_count": 18
+  },
+  {
+    "id": "A008",
+    "title": "DECA Inc. | Preparing Emerging Leaders and Entrepreneurs",
+    "url": "https://www.deca.org/",
+    "kind": "外链网页",
+    "text_file": "sources/A008.txt",
+    "candidate_count": 4
+  },
+  {
+    "id": "A011",
+    "title": "Judge Advocate General's Corps - Wikipedia",
+    "url": "https://en.m.wikipedia.org/wiki/Judge_Advocate_General%27s_Corps",
+    "kind": "外链网页",
+    "text_file": "sources/A011.txt",
+    "candidate_count": 11
+  },
+  {
+    "id": "A012",
+    "title": "Mission, Vision, & History | Harvard",
+    "url": "https://college.harvard.edu/about/mission-vision-history",
+    "kind": "外链网页",
+    "text_file": "sources/A012.txt",
+    "candidate_count": 4
+  },
+  {
+    "id": "A013",
+    "title": "Research Science Institute | Center for Excellence in Education",
+    "url": "https://www.cee.org/research-science-institute",
+    "kind": "外链网页",
+    "text_file": "sources/A013.txt",
+    "candidate_count": 4
+  },
+  {
+    "id": "A014",
+    "title": "SUMaC Home Page | Stanford Pre-Collegiate Studies",
+    "url": "https://sumac.spcs.stanford.edu/",
+    "kind": "外链网页",
+    "text_file": "sources/A014.txt",
+    "candidate_count": 11
+  },
+  {
+    "id": "A015",
+    "title": "UCSD Research Experience for High School Students | SDSC StudentTech",
+    "url": "https://education.sdsc.edu/studenttech/rehs/",
+    "kind": "外链网页",
+    "text_file": "sources/A015.txt",
+    "candidate_count": 9
+  },
+  {
+    "id": "A016",
+    "title": "Program Descriptions",
+    "url": "https://www.stonybrook.edu/commcms/garcia/summer_program/program_description.php",
+    "kind": "外链网页",
+    "text_file": "sources/A016.txt",
+    "candidate_count": 5
+  },
+  {
+    "id": "A019",
+    "title": "Leadership in the Business World - Wharton Global Youth Program",
+    "url": "https://www.wharton.upenn.edu/leadership-business-world/",
+    "kind": "外链网页",
+    "text_file": "sources/A019.txt",
+    "candidate_count": 5
+  },
+  {
+    "id": "A020",
+    "title": "Welcome\n | Yale Young Global Scholars",
+    "url": "http://globalscholars.yale.edu/",
+    "kind": "外链网页",
+    "text_file": "sources/A020.txt",
+    "candidate_count": 3
+  },
+  {
+    "id": "A021",
+    "title": "Homepage - SSP International",
+    "url": "https://summerscience.org",
+    "kind": "外链网页",
+    "text_file": "sources/A021.txt",
+    "candidate_count": 5
+  },
+  {
+    "id": "A022",
+    "title": "30 Most Prestigious Summer Programs for High Schoolers in 2026 | CollegeVine Blog",
+    "url": "https://blog.collegevine.com/most-prestigious-summer-programs-for-high-school-students/",
+    "kind": "外链网页",
+    "text_file": "sources/A022.txt",
+    "candidate_count": 19
+  },
+  {
+    "id": "A024",
+    "title": "The 25 Best Pre-College Summer Science Programs For High School Students",
+    "url": "https://www.bestcollegereviews.org/features/pre-college-summer-science-programs-high-school-students/",
+    "kind": "外链网页",
+    "text_file": "sources/A024.txt",
+    "candidate_count": 19
+  },
+  {
+    "id": "A025",
+    "title": "Summer Technology Programs And Bootcamps",
+    "url": "https://www.bestcollegereviews.org/features/pre-college-summer-technology-programs-high-school-students/",
+    "kind": "外链网页",
+    "text_file": "sources/A025.txt",
+    "candidate_count": 5
+  },
+  {
+    "id": "A026",
+    "title": "50 Best Pre-College Summer Business Programs For High School Students",
+    "url": "https://www.bestcollegereviews.org/features/pre-college-summer-business-programs-high-school-students/",
+    "kind": "外链网页",
+    "text_file": "sources/A026.txt",
+    "candidate_count": 23
+  },
+  {
+    "id": "A027",
+    "title": "11 Humanities Summer Programs for High School Students",
+    "url": "https://www.lumiere-education.com/post/10-humanities-summer-programs-for-high-school-students",
+    "kind": "外链网页",
+    "text_file": "sources/A027.txt",
+    "candidate_count": 17
+  },
+  {
+    "id": "A028",
+    "title": "美国高校加大对中国学生审核力度—新闻—科学网",
+    "url": "http://news.sciencenet.cn/htmlnews/2013/11/284781.shtm",
+    "kind": "外链网页",
+    "text_file": "sources/A028.txt",
+    "candidate_count": 3
+  },
+  {
+    "id": "A035",
+    "title": "Affirmative action in university admissions: Research roundup",
+    "url": "http://journalistsresource.org/studies/society/race-society/affirmative-action-in-university-admissions-research-roundup",
+    "kind": "外链网页",
+    "text_file": "sources/A035.txt",
+    "candidate_count": 32
+  },
+  {
+    "id": "A036",
+    "title": "2027 Best Private High Schools in America - Niche",
+    "url": "https://k12.niche.com/rankings/private-high-schools/best-overall/",
+    "kind": "外链网页",
+    "text_file": "sources/A036.txt",
+    "candidate_count": 30
+  },
+  {
+    "id": "A037",
+    "title": "Apply to college with Common App",
+    "url": "http://www.commonapp.org/",
+    "kind": "外链网页",
+    "text_file": "sources/A037.txt",
+    "candidate_count": 5
+  },
+  {
+    "id": "A039",
+    "title": "The Making of a Harvard Feeder School | The Harvard Crimson",
+    "url": "http://www.thecrimson.com/article/2013/12/13/making-harvard-feeder-schools/",
+    "kind": "外链网页",
+    "text_file": "sources/A039.txt",
+    "candidate_count": 8
+  },
+  {
+    "id": "A044",
+    "title": "Samaritan's Purse - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Samaritan%27s_Purse",
+    "kind": "外链网页",
+    "text_file": "sources/A044.txt",
+    "candidate_count": 31
+  },
+  {
+    "id": "A045",
+    "title": "Salvation Army - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Salvation_Army",
+    "kind": "外链网页",
+    "text_file": "sources/A045.txt",
+    "candidate_count": 67
+  },
+  {
+    "id": "A046",
+    "title": "Habitat for Humanity - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habitat_for_Humanity",
+    "kind": "外链网页",
+    "text_file": "sources/A046.txt",
+    "candidate_count": 11
+  },
+  {
+    "id": "A048",
+    "title": "2012 Ivy League Admissions Statistics | Class of 2016 | Ivy Coach",
+    "url": "https://www.ivycoach.com/2016-ivy-league-admissions-statistics/",
+    "kind": "外链网页",
+    "text_file": "sources/A048.txt",
+    "candidate_count": 10
+  },
+  {
+    "id": "A049",
+    "title": "Early Action Schools: Complete List of EA Colleges · PrepScholar",
+    "url": "https://blog.prepscholar.com/early-action-schools-and-colleges-complete-list",
+    "kind": "外链网页",
+    "text_file": "sources/A049.txt",
+    "candidate_count": 18
+  },
+  {
+    "id": "A050",
+    "title": "Early Decision Schools: Complete List of ED Colleges · PrepScholar",
+    "url": "https://blog.prepscholar.com/early-decision-schools-and-colleges-complete-list",
+    "kind": "外链网页",
+    "text_file": "sources/A050.txt",
+    "candidate_count": 15
+  },
+  {
+    "id": "V001",
+    "title": "Business Education, Competition, and College Application",
+    "url": "https://us06web.zoom.us/rec/share/TjA2uh_NtDxHf8ub7wCU1Qm9d9WumRfCiualrbZuPdbGnDDIxNPgaV70v6sDqcMw.Idw3k_wjXn7cWQnD",
+    "kind": "视频机器转写",
+    "text_file": "sources/V001.txt",
+    "candidate_count": 18,
+    "source_sha256": "08458344b520660f9ee3ff9cd9ce470d1924bf5c799c3adfeaf1704a89f23977",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V002",
+    "title": "【我不是郝老师】专访美国名校申请专家黄少华教授（Dr. Edgar Huang) (上) 做父母的艺术与技巧",
+    "url": "https://www.youtube.com/watch?v=atI8hT2Ogvg",
+    "kind": "视频机器转写",
+    "text_file": "sources/V002.txt",
+    "candidate_count": 2,
+    "source_sha256": "6b177494ba6bb73dcaf42e5b7de5f1aadfa1a711f3bef9de4a8f234f97d770d0",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V003",
+    "title": "【我不是郝老师】专访美国名校申请专家黄少华教授（Dr. Edgar Huang) 之名校申请系列 (1) 游戏规则",
+    "url": "https://www.youtube.com/watch?v=GYWmSUJht10",
+    "kind": "视频机器转写",
+    "text_file": "sources/V003.txt",
+    "candidate_count": 1,
+    "source_sha256": "9ffde397094466d5685fd5a8847860781b0fa5b1cb0d3389e18feae559434a87",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V004",
+    "title": "【我不是郝老师】专访美国专家黄少华教授（Dr. Edgar Huang) 之名校申请系列 (2) GPA/SAT/ACT",
+    "url": "https://www.youtube.com/watch?v=3OnD7dWaPjE",
+    "kind": "视频机器转写",
+    "text_file": "sources/V004.txt",
+    "candidate_count": 1,
+    "source_sha256": "d7baa5634396491dedd14f7ce0a4b3f0a268487a5718245e2cad1a42dda4c807",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V005",
+    "title": "专访美国名校申请专家黄少华教授（Dr. Edgar Huang) 之名校申请系列 (3) 社区服务, 你的与众不同在哪里?",
+    "url": "https://www.youtube.com/watch?v=naU6bWCywEI",
+    "kind": "视频机器转写",
+    "text_file": "sources/V005.txt",
+    "candidate_count": 1,
+    "source_sha256": "e2c2132b589b4de044ea853d3ea4c966cdf1714eaf9724a047c74aaa1004e6f2",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V006",
+    "title": "专访美国名校申请专家黄少华教授（Dr. Edgar Huang) 之名校申请系列 (4) 文书写作, 妙笔生辉写自己！",
+    "url": "https://www.youtube.com/watch?v=PXyId7YiFkM",
+    "kind": "视频机器转写",
+    "text_file": "sources/V006.txt",
+    "candidate_count": 1,
+    "source_sha256": "3ac3dc3104c017300a3498c2a04624454cf66e99fa059b4bd7df7eea85cf7117",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V007",
+    "title": "专访美国名校申请专家黄少华教授（Dr. Edgar Huang) 之名校申请系列 (5) 课外活动和推荐信",
+    "url": "https://www.youtube.com/watch?v=aZ880GT8B-A",
+    "kind": "视频机器转写",
+    "text_file": "sources/V007.txt",
+    "candidate_count": 2,
+    "source_sha256": "5e6d1ab5061f96b68922c886660322498abc4c284bf13b2f174ee75caeb16c6a",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V008",
+    "title": "Turning Your Dream College into Reality",
+    "url": "https://www.youtube.com/watch?v=ZZrmdQlNNZA",
+    "kind": "视频机器转写",
+    "text_file": "sources/V008.txt",
+    "candidate_count": 5,
+    "source_sha256": "f963b4f59692ae26d7dcef6baab12a801896a9df6432cb4e9dfa88486a432105",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V009",
+    "title": "Pitfalls to avoid in college application essay writing",
+    "url": "https://www.youtube.com/watch?v=WbpiFg0dzCo",
+    "kind": "视频机器转写",
+    "text_file": "sources/V009.txt",
+    "candidate_count": 13,
+    "source_sha256": "64b801aa77542e05a71222f7ffbc5f8b319b093c854a5d11d4d8b69b1e13b0db",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V010",
+    "title": "双赢的公益——社区服务与美国名校申请",
+    "url": "https://www.youtube.com/watch?v=8y0FCDT0Mf4",
+    "kind": "视频机器转写",
+    "text_file": "sources/V010.txt",
+    "candidate_count": 1,
+    "source_sha256": "9d3034c2eab3fa423246c98a331d934ef8178a7d2139e4486b126aee149d5a99",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V011",
+    "title": "大学申请辅导到底是怎么回事？",
+    "url": "https://www.youtube.com/watch?v=Z2PNHALxz5A",
+    "kind": "视频机器转写",
+    "text_file": "sources/V011.txt",
+    "candidate_count": 3,
+    "source_sha256": "83a701c8a611bf811a8295b37f4b241314c70ff21537722cc8843d3b838c8f3d",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V012",
+    "title": "Common-App-based College Application Preparation",
+    "url": "https://www.youtube.com/watch?v=bn9MGFni_o0",
+    "kind": "视频机器转写",
+    "text_file": "sources/V012.txt",
+    "candidate_count": 9,
+    "source_sha256": "f87ae58131cd62dd8096b36c03bd63c8ae7c23a876f5ed1cc612fe003fe7de3e",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V013",
+    "title": "Do you really understand college application essay questions?",
+    "url": "https://www.youtube.com/watch?v=n2Tj4m48Qpo",
+    "kind": "视频机器转写",
+    "text_file": "sources/V013.txt",
+    "candidate_count": 13,
+    "source_sha256": "504124e95d53cb066cbe0de5f1429fb1a828b821ec141396bd8d09a665e05040",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V014",
+    "title": "Do You REALLY Understand   College Application Essay Questions? Part II",
+    "url": "https://www.youtube.com/watch?v=OWEXIZZkHPo",
+    "kind": "视频机器转写",
+    "text_file": "sources/V014.txt",
+    "candidate_count": 10,
+    "source_sha256": "de1974ace0fb73bf0a4002906fcca113507e036300e0ab1c3693846421b97cfa",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V015",
+    "title": "黄少华博士：从大学申请作文题看如何为申请美国名校做准备",
+    "url": "https://www.youtube.com/watch?v=sZrV0k-rH8k",
+    "kind": "视频机器转写",
+    "text_file": "sources/V015.txt",
+    "candidate_count": 9,
+    "source_sha256": "d1b14b8bfed90228be86d19fb0fd391b6044865a885ed33eb4ae2c3f3f051c33",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V016",
+    "title": "Academic Preparation for Applying to Top US Colleges/为在美国大学申请时声称专业做准备",
+    "url": "https://www.youtube.com/watch?v=pXDOVFTW5ro",
+    "kind": "视频机器转写",
+    "text_file": "sources/V016.txt",
+    "candidate_count": 16,
+    "source_sha256": "703869ae51d0bb109e7eb1a4b03c405a8e889e36eea0b05ee9a6f920b049769e",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V017",
+    "title": "Writing Evidence based College Application Essays",
+    "url": "https://www.youtube.com/watch?v=9lfRCpeeET4",
+    "kind": "视频机器转写",
+    "text_file": "sources/V017.txt",
+    "candidate_count": 2,
+    "source_sha256": "b43aa64944a8494da69826c0a11b08d6741ad74539366848603cb75ad2087c91",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V018",
+    "title": "Writing evidence based college application essays 2",
+    "url": "https://www.youtube.com/watch?v=B07zqrboPdM",
+    "kind": "视频机器转写",
+    "text_file": "sources/V018.txt",
+    "candidate_count": 14,
+    "source_sha256": "2e2a1ae44ef4d4e294cca249b4a6b0183c9fa9ba1de7560ce78b1c72c0c8c266",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V019",
+    "title": "中国高中生申请美国名校面临的挑战和对策",
+    "url": "https://www.youtube.com/watch?v=S4U1EzOL2qY",
+    "kind": "视频机器转写",
+    "text_file": "sources/V019.txt",
+    "candidate_count": 8,
+    "source_sha256": "558b4856a81f42145c4819b79dc9abf8c2648410cc9c2ddba4370acdb576ac38",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V020",
+    "title": "为申请美国梦校做准备：高中四年如何度过",
+    "url": "https://www.youtube.com/watch?v=xWGJ2RZusb4",
+    "kind": "视频机器转写",
+    "text_file": "sources/V020.txt",
+    "candidate_count": 4,
+    "source_sha256": "cc5a7016e35973739b06327e9ff6fde74b57fc99893007857224fae3d7690c68",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V021",
+    "title": "How Should High School Seniors Prepare for College Applications",
+    "url": "https://www.youtube.com/watch?v=OIFlY8dF2Uc",
+    "kind": "视频机器转写",
+    "text_file": "sources/V021.txt",
+    "candidate_count": 12,
+    "source_sha256": "9f4014dd42e0b4218b6edba5781a4b9cbac76e3285c10954c5ff702f80ff3fa4",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V022",
+    "title": "Making Preparation for Applying to Your Dream College by Dr  Edgar Huang",
+    "url": "https://www.youtube.com/watch?v=Hy-hllSzNZA",
+    "kind": "视频机器转写",
+    "text_file": "sources/V022.txt",
+    "candidate_count": 21,
+    "source_sha256": "829f56d44a3fc13abb4a5b728ea6d76af00245a8a60d0afb708cd098981d7076",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V023",
+    "title": "Dr  Edgar Huang: What Matters in College Applications?",
+    "url": "https://www.youtube.com/watch?v=tYCh3uN8m_o",
+    "kind": "视频机器转写",
+    "text_file": "sources/V023.txt",
+    "candidate_count": 21,
+    "source_sha256": "babf37797c483a41f71ab25f9d20507dc8fd9bc2b287675945cdb17cd20d2c8e",
+    "transcript_revision": "user_confirmed_priority_review",
+    "audio_verified": false
+  },
+  {
+    "id": "V024",
+    "title": "Diversity: A Painful Essay Topic for Numerous Asian Students in College Applications",
+    "url": "https://www.youtube.com/watch?v=XILGdx4-218",
+    "kind": "视频机器转写",
+    "text_file": "sources/V024.txt",
+    "candidate_count": 5,
+    "source_sha256": "ba3c67680f98a83243b02181901f3427e2c7b7ca13931c63dc8b443003ae6e35",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "V025",
+    "title": "Rejected high school senior: Colleges lied to me",
+    "url": "https://www.youtube.com/watch?v=Zbvfizd3WlU",
+    "kind": "视频机器转写",
+    "text_file": "sources/V025.txt",
+    "candidate_count": 4,
+    "source_sha256": "00e6622f01478e0e728fbbcee3eeb3ca8284328648aa36f95d5f9e6baa4e656d",
+    "transcript_revision": "user_approved_candidates",
+    "audio_verified": false
+  },
+  {
+    "id": "G001",
+    "title": "普通孩子也能做研究 - Google Docs",
+    "url": "https://docs.google.com/document/d/1btv_zaA5InxSUQ_xH7BuW0j9uNKCXkBb1gMXE2gItj0/edit?tab=t.0",
+    "kind": "群聊转发云文档",
+    "text_file": "sources/G001.txt",
+    "candidate_count": 4,
+    "source_sha256": "83914a8334c91e8817c93e3b5fe2bd573b2bce469acba636cdc3162ee95339e1",
+    "source_group_ids": [
+      "BJ-1788704930-1546"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。"
+  },
+  {
+    "id": "G002",
+    "title": "Passion Project - Google Docs",
+    "url": "https://docs.google.com/document/d/1XL-pPy5fza6eROOL5oJtOAx2DKO0Df8DGSaGo-yGL8k/edit?usp=drivesdk",
+    "kind": "群聊转发云文档",
+    "text_file": "sources/G002.txt",
+    "candidate_count": 8,
+    "source_sha256": "18cfe82fe7f8b09c81bdc3652ff1cc5823b24e4c2de768d70a7f1f82f0104367",
+    "source_group_ids": [
+      "BJ-1789496681-1550"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。"
+  },
+  {
+    "id": "V026",
+    "title": "The Coolidge Scholarship - YouTube",
+    "url": "https://youtu.be/ii_SoO95daA?si=HyynNP_ugPeIPk5I",
+    "kind": "群聊转发视频字幕",
+    "text_file": "sources/V026.txt",
+    "candidate_count": 1,
+    "source_sha256": "9bd8f97f841eac7969e45eb851a5f0462b0defdf6b25a907cdf1054fce505fbc",
+    "source_group_ids": [
+      "YF-1757559074-14114"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。 字幕为发布者字幕，未逐段核听，画面未系统提取。"
+  },
+  {
+    "id": "V027",
+    "title": "Min Jin Lee, Yale Class Day Speaker 2026 - YouTube",
+    "url": "https://youtu.be/n6XStr7ErSg?si=hQbtABAA3CX5YWUv",
+    "kind": "群聊转发视频字幕",
+    "text_file": "sources/V027.txt",
+    "candidate_count": 2,
+    "source_sha256": "9a099d35973b2b7b1999a4ca96cd03e7e5c7ab6b970d83f68b68e593a5c08f3c",
+    "source_group_ids": [
+      "YF-1781305044-19144"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。 字幕为发布者字幕，未逐段核听，画面未系统提取。"
+  },
+  {
+    "id": "V028",
+    "title": "Lamya Butt at Baccalaureate 2026 - YouTube",
+    "url": "https://youtu.be/5dxCOxxTvBc?si=OL4wepf7012Ikksz",
+    "kind": "群聊转发视频字幕",
+    "text_file": "sources/V028.txt",
+    "candidate_count": 2,
+    "source_sha256": "2c3dd6c6f59f005a66122738fcd0936434639aa95eb23b3bd1869037c3f2a8e2",
+    "source_group_ids": [
+      "YF-1781484634-19331"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。 字幕为发布者字幕，未逐段核听，画面未系统提取。"
+  },
+  {
+    "id": "V029",
+    "title": "ACSL 2025 - 2026 - YouTube",
+    "url": "https://youtu.be/W74x0s2Yzfs?si=m-v8chDqqDsQwogC",
+    "kind": "群聊转发视频字幕",
+    "text_file": "sources/V029.txt",
+    "candidate_count": 1,
+    "source_sha256": "7a98a0809387834c7acfbede66cb60878016394dabf9b89ef88827fb8e9e4937",
+    "source_group_ids": [
+      "BJ-1763246959-1609"
+    ],
+    "limits": "群聊分享链接，作者身份及事实尚未独立验证；这是来源观点，不等于顾问本人观点或招生规则。 字幕为自动字幕，未逐段核听，画面未系统提取。"
+  },
+  {
+    "id": "V030",
+    "title": "Yale Class Day演讲尾段（自动字幕）",
+    "url": "https://youtu.be/n6XStr7ErSg?si=hQbtABAA3CX5YWUv",
+    "kind": "群聊转发视频自动字幕补充",
+    "text_file": "sources/V030.txt",
+    "candidate_count": 0,
+    "source_sha256": "3415e61fc9a883ccb71861fe5e44e1c720b61cbfba98fab3ea69dcd7e8433f3e",
+    "source_group_ids": [
+      "YF-1781305044-19144"
+    ],
+    "limits": "自动字幕未核听；作为同一视频尾段，不是独立视频或独立案例。"
+  }
+]

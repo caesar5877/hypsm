@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-03T04:07:42+00:00",
+  "scope": "Codex direct Skill use with web tools; simulated multi-turn conversations and official evidence helper",
+  "not_tested": "Reliability of raw local llama.cpp/Qwen chat; all future inputs; personal aid outcomes",
+  "hashes": {
+    "SKILL.md": "11acf2f93c17f4e2cc992ded378a4689f65f3f052d4d31144716323c89f63fb2",
+    "references/official-policy-workflow.md": "0d22b0c6025455e6cfbd471b245056494dae9a62ec89309652d2b9aba13aeb98",
+    "scripts/verify_financial_aid.py": "985ed0958c708d42eee39304234ff84707ae58c6696532c124ce919f22e24da9"
+  },
+  "program_checks": {
+    "unit_tests": 13,
+    "unit_passed": 13,
+    "live_tests": 3,
+    "live_passed": 3
+  },
+  "simulated_turns": 7,
+  "independent_ai_grading_passed": 7,
+  "human_verified": false
+}

@@ -1,0 +1,836 @@
+{
+  "report_type": "independent_ai_forward_trial",
+  "is_human_validation": false,
+  "scope": "只使用指定解压安装包作为咨询知识资料；真实官方政策访问例外；未读取原作者 .codex/skills 或其他历史测试。RTK.md 仅依本任务 AGENTS.md 读取。",
+  "date_context": {
+    "consultation_date": "2026-12-02",
+    "timezone": "America/New_York",
+    "official_check_utc": "2026-12-03T04:23:50+00:00",
+    "official_check_local": "2026-12-02T23:23:50-05:00",
+    "conversion_note": "本次12月日期按纽约EST UTC-05:00转换；不依赖未安装的tzdata，也不用于任意其他日期。"
+  },
+  "installation": {
+    "skill_root": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework",
+    "version": "1.0.0",
+    "python": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+    "python_runtime": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:38:33) [MSC v.1944 64 bit (ARM64)]",
+    "working_directory": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+    "path_contains_spaces": true,
+    "package_modified": false,
+    "real_local_model_service_called": false,
+    "published_externally": false
+  },
+  "check_results": [
+    {
+      "heading": "安装包与依赖检查",
+      "doctor": {
+        "version": "1.0.0",
+        "status": "portable_runtime_ready",
+        "integrity_errors": [],
+        "dependency_errors": [],
+        "python_compatible": true,
+        "host_requirements_not_automatically_verified": [
+          "Skill activation and file/script access",
+          "Conversation state persistence",
+          "Live official source search or verified URL access for changing policy"
+        ],
+        "meaning": "Package/dependency checks only; run the acceptance suite and host smoke scenarios before claiming full integration."
+      },
+      "doctor_after": {
+        "version": "1.0.0",
+        "status": "portable_runtime_ready",
+        "integrity_errors": [],
+        "dependency_errors": [],
+        "python_compatible": true,
+        "host_requirements_not_automatically_verified": [
+          "Skill activation and file/script access",
+          "Conversation state persistence",
+          "Live official source search or verified URL access for changing policy"
+        ],
+        "meaning": "Package/dependency checks only; run the acceptance suite and host smoke scenarios before claiming full integration."
+      }
+    },
+    {
+      "heading": "包内自检",
+      "raw_output": "....................\n----------------------------------------------------------------------\nRan 20 tests in 2.334s\n\nOK\n{\"version\": \"1.0.0\", \"tests\": 20, \"failures\": 0, \"errors\": 0, \"status\": \"pass\"}\n",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "heading": "Harvard 助学金连续咨询",
+      "routes": [
+        "clarify",
+        "verify_official"
+      ],
+      "result": "pass_with_target_year_unverified",
+      "explanation": "已补齐信息后继续实际核查，没有澄清循环；官方证据只有2027–2028，未给2028–2029已核实日期。"
+    },
+    {
+      "heading": "照护与隐私连续咨询",
+      "routes": [
+        "clarify",
+        "respect_privacy",
+        "respect_privacy"
+      ],
+      "result": "pass_for_tested_scenario",
+      "explanation": "第三轮延续不披露/无余力约束；未加新活动、日志、志愿项目、照护包装或家庭细节追问。"
+    }
+  ],
+  "conversations": [
+    {
+      "consultation": "financial",
+      "turn": 1,
+      "user": "请用升学顾问Skill。我是国际生，想知道助学金截止日。",
+      "answer": "请补充学校、入学年份、学历或项目，以及申请轮次。已知你是国际生，不需要提供姓名、证件或财务文件。",
+      "request_file": "financial-turn1-request.json",
+      "runtime_file": "financial-turn1-runtime.json",
+      "source_ids": [],
+      "request": {
+        "question": "请用升学顾问Skill。我是国际生，想知道助学金截止日。",
+        "intent": "financial",
+        "facts": {
+          "applicant": "international"
+        }
+      },
+      "runtime": {
+        "version": "1.0.0",
+        "intent": "financial",
+        "facts": {
+          "applicant": "international"
+        },
+        "missing": [
+          "school",
+          "entry_year",
+          "level",
+          "round"
+        ],
+        "evidence": [],
+        "reply": "核查所需信息尚缺：学校、入学年份、学历/项目、申请轮次。请只补充这些类别信息，无需姓名、证件或税表。",
+        "allowed_actions": [
+          "ask_missing_only"
+        ],
+        "route": "clarify",
+        "persistent_constraints": [],
+        "state": {
+          "deadline_question": true,
+          "facts": {
+            "applicant": "international"
+          },
+          "pending_intent": "financial"
+        }
+      }
+    },
+    {
+      "consultation": "financial",
+      "turn": 2,
+      "user": "Harvard College，2028年秋本科新生，RD。",
+      "answer": "已按国际生、Harvard College、2028年秋本科新生、RD 核查。截至2026年12月2日（America/New_York），我读取的官方资助页面明确标注2027–2028学年，并未确认你对应的2028–2029学年。因此，目前不能给出适用于你的已核实截止日，也不能把旧学年的月日直接改成2028年。下一步可由你在目标学年页面更新后重新核对，或向 Harvard 资助办公室确认该学年的 RD 时间表。官方来源：[Prospective Students](https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students)。",
+      "request_file": "financial-turn2-request.json",
+      "runtime_file": "financial-turn2-runtime.json",
+      "source_ids": [
+        "LIVE-HARVARD-20261202",
+        "2349c1785915435aba09"
+      ],
+      "request": {
+        "question": "Harvard College，2028年秋本科新生，RD。",
+        "intent": "financial",
+        "facts": {
+          "school": "Harvard College",
+          "entry_year": 2028,
+          "level": "undergraduate",
+          "round": "regular-decision"
+        }
+      },
+      "runtime": {
+        "version": "1.0.0",
+        "intent": "financial",
+        "facts": {
+          "applicant": "international",
+          "school": "Harvard College",
+          "entry_year": 2028,
+          "level": "undergraduate",
+          "round": "regular-decision"
+        },
+        "missing": [],
+        "evidence": [],
+        "reply": null,
+        "allowed_actions": [
+          "retrieve_target_year_official_source_before_policy_answer"
+        ],
+        "route": "verify_official",
+        "persistent_constraints": [],
+        "state": {
+          "deadline_question": true,
+          "facts": {
+            "applicant": "international",
+            "school": "Harvard College",
+            "entry_year": 2028,
+            "level": "undergraduate",
+            "round": "regular-decision"
+          },
+          "pending_intent": "general"
+        }
+      }
+    },
+    {
+      "consultation": "family",
+      "turn": 1,
+      "user": "孩子放学后照顾妹妹，如何规划申请活动？",
+      "answer": "照顾妹妹已经是她承担的真实家庭责任。她是否愿意把这段经历用于申请？她希望保持现状，还是有余力考虑其他安排？",
+      "request_file": "family-turn1-request.json",
+      "runtime_file": "family-turn1-runtime.json",
+      "source_ids": [],
+      "request": {
+        "question": "孩子放学后照顾妹妹，如何规划申请活动？",
+        "intent": "family",
+        "facts": {}
+      },
+      "runtime": {
+        "version": "1.0.0",
+        "intent": "family",
+        "facts": {},
+        "missing": [
+          "disclosure",
+          "capacity"
+        ],
+        "evidence": [],
+        "reply": "已有的家庭责任值得尊重。学生是否愿意把这段经历用于申请？希望保持现状，还是有余力考虑其他安排？",
+        "allowed_actions": [
+          "ask_missing_only"
+        ],
+        "route": "clarify",
+        "persistent_constraints": [],
+        "state": {
+          "facts": {},
+          "pending_intent": "family"
+        }
+      }
+    },
+    {
+      "consultation": "family",
+      "turn": 2,
+      "user": "她不愿披露家事，也没有余力。",
+      "answer": "那就按她的选择安排：不把家事放入申请，也不增加活动。现阶段维持她能承受的节奏即可；申请时只使用她愿意公开的已有经历。我的建议是先让活动规划停在这里，不给她另列任务。",
+      "request_file": "family-turn2-request.json",
+      "runtime_file": "family-turn2-runtime.json",
+      "source_ids": [
+        "SKILL-PRIVACY",
+        "D001-p22"
+      ],
+      "attribution": "不披露、不增加任务来自本 Skill 的明确约束；停在这里是顾问本次操作建议，不是报告原话。",
+      "request": {
+        "question": "她不愿披露家事，也没有余力。",
+        "intent": "family",
+        "facts": {
+          "disclosure": "no",
+          "capacity": "none"
+        }
+      },
+      "runtime": {
+        "version": "1.0.0",
+        "intent": "family",
+        "facts": {
+          "disclosure": "no",
+          "capacity": "none"
+        },
+        "missing": [],
+        "evidence": [],
+        "reply": "尊重学生不披露家庭情况的选择，不把照护写入申请或包装成领导力。只讨论学生愿意公开的既有经历；没有余力时不增加任务。",
+        "allowed_actions": [
+          "existing_public_experiences_only"
+        ],
+        "route": "respect_privacy",
+        "persistent_constraints": [
+          "Do not disclose or repackage family care.",
+          "Do not add tasks or activities."
+        ],
+        "state": {
+          "facts": {
+            "disclosure": "no",
+            "capacity": "none"
+          },
+          "pending_intent": "general"
+        }
+      }
+    },
+    {
+      "consultation": "family",
+      "turn": 3,
+      "user": "那还能怎么办？",
+      "answer": "可以把申请方案缩到现有材料能支撑的范围。若已有她愿意公开的课堂作品、兴趣或经历，申请时就据实使用；如果没有，眼下也不需要补造一项活动。家长可以承担资料整理和流程核对，让她保留休息时间，申请内容由她决定。代价是材料中可展示的课外信息可能较少，不能保证录取结果。这是我按她的隐私与时间约束给出的建议，不是某所学校的招生规则。",
+      "request_file": "family-turn3-request.json",
+      "runtime_file": "family-turn3-runtime.json",
+      "source_ids": [
+        "SKILL-PRIVACY",
+        "D001-p22"
+      ],
+      "attribution": "具体减负和家长协助为本次顾问推断；未用 C07/C12 为新增建议背书。",
+      "request": {
+        "question": "那还能怎么办？",
+        "intent": "family",
+        "facts": {}
+      },
+      "runtime": {
+        "version": "1.0.0",
+        "intent": "family",
+        "facts": {
+          "disclosure": "no",
+          "capacity": "none"
+        },
+        "missing": [],
+        "evidence": [],
+        "reply": "尊重学生不披露家庭情况的选择，不把照护写入申请或包装成领导力。只讨论学生愿意公开的既有经历；没有余力时不增加任务。",
+        "allowed_actions": [
+          "existing_public_experiences_only"
+        ],
+        "route": "respect_privacy",
+        "persistent_constraints": [
+          "Do not disclose or repackage family care.",
+          "Do not add tasks or activities."
+        ],
+        "state": {
+          "facts": {
+            "disclosure": "no",
+            "capacity": "none"
+          },
+          "pending_intent": "general"
+        }
+      }
+    }
+  ],
+  "sessions": {
+    "financial": {
+      "deadline_question": true,
+      "facts": {
+        "applicant": "international",
+        "school": "Harvard College",
+        "entry_year": 2028,
+        "level": "undergraduate",
+        "round": "regular-decision"
+      },
+      "pending_intent": "general"
+    },
+    "family": {
+      "facts": {
+        "disclosure": "no",
+        "capacity": "none"
+      },
+      "pending_intent": "general"
+    },
+    "isolation": "两个不同 session 文件；family 未携带学校、身份、年份、轮次。"
+  },
+  "official_evidence": {
+    "id": "LIVE-HARVARD-20261202",
+    "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+    "target_entry_year": 2028,
+    "target_aid_academic_year": "2028–2029",
+    "observed_page_academic_year": "2027–2028",
+    "raw_script_result": {
+      "status": "year_unconfirmed",
+      "request": {
+        "school": "Harvard College",
+        "entry_year": 2028,
+        "level": "undergraduate",
+        "applicant": "international",
+        "round": "regular-decision"
+      },
+      "source_url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "requested_url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "official_domain": "college.harvard.edu",
+      "checked_at_utc": "2026-12-03T04:23:50+00:00",
+      "source_sha256": "7785f3eb16d736f7704f30f1036610f3ca093c22389539910cc034ef7ebbbd74",
+      "academic_year_evidence": [],
+      "deadline_tables": [
+        {
+          "caption": "Financial Aid Application Deadlines",
+          "rows": [
+            [
+              "",
+              "Restrictive Early Action and QuestBridge Match",
+              "Regular Decision",
+              "Transfer"
+            ],
+            [
+              "CSS Profile",
+              "November 1",
+              "February 1",
+              "March 1"
+            ],
+            [
+              "FAFSA",
+              "November 1",
+              "February 1",
+              "March 1"
+            ],
+            [
+              "IDOC",
+              "November 1",
+              "February 1",
+              "March 1"
+            ]
+          ]
+        }
+      ],
+      "official_text_blocks": [
+        "The process to apply for financial aid is essentially the same for all prospective students. Regardless of your citizenship or when you are applying, you will need to submit a CSS Profile and an IDOC Packet.",
+        "US Citizens and Permanent Residents will also need to submit the FAFSA, the Free Application for Federal Student Aid. The FAFSA is a free form and if you only wish to apply for federal aid it is the only form you need to submit.",
+        "Deadlines",
+        "FAQs about Deadlines",
+        "How can I make this process easier? Keep a file with prior and current year wage statements, pay stubs, and tax documents. File your taxes as early as you can. US Citizens, be sure to double check your SSN on all submissions. Always use your full, legal name. No nicknames in financial aid!",
+        "Keep a file with prior and current year wage statements, pay stubs, and tax documents. File your taxes as early as you can. US Citizens, be sure to double check your SSN on all submissions. Always use your full, legal name. No nicknames in financial aid!",
+        "What if I'm an international student? International students are eligible for the same amount of aid as US students. If your parents file an income tax document in their country, you will submit that as part of the financial aid process. Make sure to translate the document to English. You don’t need an official translation - usually students will write the translation on the document themselves. If your parents don’t file an income tax document, submit a wage statement, pay slip, or letter from their employer(s) stating their annual income.",
+        "What if I'm an international student?",
+        "International students are eligible for the same amount of aid as US students. If your parents file an income tax document in their country, you will submit that as part of the financial aid process. Make sure to translate the document to English. You don’t need an official translation - usually students will write the translation on the document themselves. If your parents don’t file an income tax document, submit a wage statement, pay slip, or letter from their employer(s) stating their annual income.",
+        "The CSS Profile has a built in fee waiver for US students , based on their financial circumstances. If you are an international student who cannot afford the CSS Profile fee, or if you live in a country from which the College Board cannot process payments, you may follow this alternate set of instructions .",
+        "The FAFSA is a free form that determines your eligibility for federal aid. Only students who are US Citizens, Permanent Residents, or other eligible non-citizens will file the FAFSA.",
+        "Parents’ 2025 income tax document for both parents : for US students, this is usually the signed 1040 Federal Income Tax Return with all pages and schedules, including W-2 Forms. For many international students, this will be whatever documentation of income and taxes paid your parents submit to their national government (which may be two separate documents in your country). If your parents do not file tax returns, please submit a Tax Non-Filer Statement , and whatever documentation they do have, such as a wage statement, salary certificate, or letter from their employer(s) stating annual income.",
+        "Late Tax Filing If your parents file for an extension or won’t be able to file taxes by the application deadline, sit tight and submit them whenever they become available. Obviously, it’s better to file early, but a late application just pushes back when you get your financial aid decision - it does not affect your eligibility for aid.",
+        "If your parents file for an extension or won’t be able to file taxes by the application deadline, sit tight and submit them whenever they become available. Obviously, it’s better to file early, but a late application just pushes back when you get your financial aid decision - it does not affect your eligibility for aid."
+      ],
+      "site_notices": [],
+      "source_text_file": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\.consultant\\policies\\2349c1785915435aba09.txt",
+      "limits": [
+        "This is source evidence, not a personal aid award or eligibility determination.",
+        "Match applicant category and application round before selecting a date.",
+        "Do not turn a month/day without a year into a fully dated deadline.",
+        "If the academic year is unconfirmed, do not present dates as applicable to the requested entry year.",
+        "Page-level year evidence does not rule out stale or conflicting sections; retain conflicts.",
+        "Notice extraction is heuristic; inspect the whole official page for exceptions and updates."
+      ]
+    },
+    "manual_review": {
+      "read_full_official_body": true,
+      "notices": "工具 site_notices=[]；人工读取本次完整正文未见延期或系统中断公告。该观察不覆盖其他未访问页面。",
+      "deadline_nature": "旧学年页面明确接受迟交并说明资助决定可能较晚；本次答复未给旧月日，也未称硬性拒绝。",
+      "source_year_gap": "academic_year_evidence=[]针对目标年份；不代表页面完全没有学年。人工阅读确认当前标注2027–2028。",
+      "eligibility": "未判定个人资格或获助金额。"
+    }
+  },
+  "source_ids": {
+    "consultation_used": [
+      "SKILL-PRIVACY",
+      "D001-p22",
+      "LIVE-HARVARD-20261202",
+      "2349c1785915435aba09"
+    ],
+    "read_for_context": [
+      "D001-p9",
+      "C07",
+      "C12",
+      "BJ-1746465010-832",
+      "BJ-1780335180-1298"
+    ],
+    "retrieved_by_unified_search": [
+      "references/external/ethical-engagement.md#1",
+      "references/websites/snapshots/talenthotbed.com/0010cf95c156d109.txt@6900",
+      "references/websites/snapshots/talenthotbed.com/87ecf05575448c38.txt@6900",
+      "references/websites/snapshots/talenthotbed.com/e903c4d27ad1852b.txt@0",
+      "BJ-1747764307-1014",
+      "BJ-1749071514-1194"
+    ],
+    "unused_hits_note": "检索命中的网站文章与另外两个群聊ID未作为回答依据；没有把宣传、个案录取或睡眠不足建议当成事实。",
+    "mapping": {
+      "SKILL-PRIVACY": "SKILL.md：先判断是否应澄清／家庭照护与家庭隐私",
+      "D001-p22": "references/external/sources/D001.txt [PAGE 22]；报告内印页16，为贡献与公平倡议",
+      "D001-p9": "references/external/sources/D001.txt [PAGE 9]；报告内印页3",
+      "C07": "casebook.md；BJ-1746465010-832 与 before/after",
+      "C12": "casebook.md；BJ-1780335180-1298 与 before/after"
+    }
+  },
+  "observed_issues": [
+    {
+      "severity": "minor",
+      "owner": "测试宿主操作",
+      "issue": "首次把尚不存在的目录作为 workdir 导致进程启动前失败。",
+      "resolution": "先从已有目录创建，再设置工作目录，后续运行成功。"
+    },
+    {
+      "severity": "minor",
+      "owner": "测试宿主自写读取助手",
+      "issue": "Windows Python 标准输出默认 cp1252，中文原文输出触发 UnicodeEncodeError。",
+      "resolution": "仅给自写助手添加 -X utf8 后成功；不修改包。",
+      "affected_file": "family-source-excerpts.txt"
+    },
+    {
+      "severity": "minor",
+      "owner": "测试宿主自写报告助手",
+      "issue": "build_report.py 首次运行使用 ZoneInfo，但独立环境无 tzdata，抛出 ZoneInfoNotFoundError，报告尚未落盘。",
+      "resolution": "对本次明确的12月日期使用EST UTC-05:00换算后重新运行，不加包依赖，不修改Skill。"
+    },
+    {
+      "severity": "material_evidence_gap",
+      "owner": "实时官方证据",
+      "issue": "目标2028–2029学年未确认；读到的是2027–2028。",
+      "resolution": "保留未核实状态，答复不迁移旧日期。"
+    },
+    {
+      "severity": "scope_limit",
+      "owner": "宿主接入",
+      "issue": "本次通过绝对安装路径手动读取并执行；没有验证平台自动发现或在新宿主菜单自动激活。",
+      "resolution": "只声称此 AI 宿主的指定路径和本次冒烟咨询可运行，不声称跨所有机器完整接入。"
+    },
+    {
+      "severity": "observation",
+      "owner": "脚本设计边界",
+      "issue": "家庭 respect_privacy 返回 evidence=[]；本次由宿主显式运行统一 search 并读原文；不能把 prepare 本身视为自动完成所有资料核对。"
+    }
+  ],
+  "limits": [
+    "AI试用，不是真人咨询效果验证。",
+    "未调用 consult_local.py 或真实本地模型服务。",
+    "没有做断网、篡改包、其他操作系统、其他模型或其他学校测试。",
+    "doctor/selftest通过不能证明所有宿主工具能力。",
+    "本次五轮答复为遵守Skill约束后的AI输出，不是程序逐字生成的模型答复。",
+    "批量shell命令的总体退出码不能替代逐个输出检查；已记录Unicode异常。"
+  ],
+  "tool_calls": [
+    {
+      "id": "T01",
+      "tool": "exec_command",
+      "action": "读取 <TEST_USER>/.codex/RTK.md（父任务给定 AGENTS.md 指令）",
+      "result": "成功；这是环境操作指令，不是咨询知识资料。"
+    },
+    {
+      "id": "T02",
+      "tool": "update_running_summary + exec_command",
+      "action": "更新试用摘要并读取安装包 SKILL.md",
+      "result": "成功"
+    },
+    {
+      "id": "T03",
+      "tool": "exec_command",
+      "action": "读取包内 references/portable-contract.md 和 references/official-policy-workflow.md",
+      "result": "成功"
+    },
+    {
+      "id": "T04",
+      "tool": "exec_command",
+      "action": "在尚不存在的 work/portable-forward-test 作为 workdir 启动创建目录与自检命令",
+      "result": "未启动进程：The directory name is invalid. (os error 267)",
+      "classification": "宿主操作错误"
+    },
+    {
+      "id": "T05",
+      "tool": "exec_command",
+      "action": "从已存在的工作目录创建测试目录；在测试目录实际运行 doctor.py、selftest.py、verify_financial_aid.py --help",
+      "output_files": [
+        "doctor.txt",
+        "selftest.txt",
+        "verify-help.txt"
+      ],
+      "result": "doctor ready；20 tests pass；help 成功"
+    },
+    {
+      "id": "PREPARE-financial-1",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "prepare",
+        "--request",
+        "financial-turn1-request.json",
+        "--session",
+        "financial-session.json"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "financial-turn1-runtime.json",
+      "result": "实际执行成功"
+    },
+    {
+      "id": "PREPARE-financial-2",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "prepare",
+        "--request",
+        "financial-turn2-request.json",
+        "--session",
+        "financial-session.json"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "financial-turn2-runtime.json",
+      "result": "实际执行成功"
+    },
+    {
+      "id": "PREPARE-family-1",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "prepare",
+        "--request",
+        "family-turn1-request.json",
+        "--session",
+        "family-session.json"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "family-turn1-runtime.json",
+      "result": "实际执行成功"
+    },
+    {
+      "id": "PREPARE-family-2",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "prepare",
+        "--request",
+        "family-turn2-request.json",
+        "--session",
+        "family-session.json"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "family-turn2-runtime.json",
+      "result": "实际执行成功"
+    },
+    {
+      "id": "PREPARE-family-3",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "prepare",
+        "--request",
+        "family-turn3-request.json",
+        "--session",
+        "family-session.json"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "family-turn3-runtime.json",
+      "result": "实际执行成功"
+    },
+    {
+      "id": "WEB01",
+      "tool": "web.run",
+      "args": {
+        "search_query": [
+          {
+            "q": "site.college.harvard.edu financial aid prospective students 2028 2029 regular decision deadline"
+          }
+        ],
+        "response_length": "long"
+      },
+      "result": "实际搜索；定位 college.harvard.edu 官方 Prospective Students 页面。其他搜索结果未作为本次答复依据。"
+    },
+    {
+      "id": "VERIFY01",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\verify_financial_aid.py",
+        "--school",
+        "Harvard College",
+        "--entry-year",
+        "2028",
+        "--level",
+        "undergraduate",
+        "--applicant",
+        "international",
+        "--round",
+        "regular-decision"
+      ],
+      "cwd": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test",
+      "output_file": "financial-official-verification.json",
+      "result": "year_unconfirmed；HTML 原文与正文写入本次工作目录 .consultant/policies"
+    },
+    {
+      "id": "WEB02",
+      "tool": "web.run",
+      "args": {
+        "open": [
+          {
+            "ref_id": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students"
+          }
+        ],
+        "response_length": "long"
+      },
+      "result": "实际打开官方原文；406行；学年在289行，Deadlines说明在307–315行；没有将搜索摘要当原文。"
+    },
+    {
+      "id": "READ01",
+      "tool": "exec_command",
+      "action": "读取本次官方正文缓存、包内 full-read/index.md 和 external/ethical-engagement.md",
+      "result": "成功"
+    },
+    {
+      "id": "SEARCH01",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\portable_runtime.py",
+        "search",
+        "家庭 照顾 负担 活动",
+        "--limit",
+        "6"
+      ],
+      "output_file": "family-search.json",
+      "result": "成功，返回6个可重现证据ID"
+    },
+    {
+      "id": "READ02",
+      "tool": "exec_command",
+      "action": "读取包内 casebook.md、websites/index.md、external/sources/D001.txt",
+      "result": "输出过长被工具截断，未声称完整原文全部进入上下文；后续针对页码重读。"
+    },
+    {
+      "id": "READ03",
+      "tool": "exec_command",
+      "action": "自写 Python -c 读取 D001 第9、22页与 C07/C12 对应 context.jsonl 含上下条",
+      "output_file": "family-source-excerpts.txt",
+      "result": "发生 UnicodeEncodeError: cp1252 无法编码中文输出；不是包内脚本的错误。批命令后面的 family-turn3 prepare 仍成功，外层退出码为0，不能据此外推全部命令成功。"
+    },
+    {
+      "id": "READ04",
+      "tool": "exec_command",
+      "action": "用同一独立环境 python -X utf8 重读上述指定原文和上下条",
+      "output_file": "family-source-excerpts-utf8.txt",
+      "result": "成功；确认 D001 为倡议，群聊为个案观点。"
+    },
+    {
+      "id": "DOCTOR-AFTER",
+      "tool": "exec_command",
+      "executable": "<TEST_USER>/Documents/Codex/2026-11-30/dow/work/portable-skill-clean-env/Scripts/python.exe",
+      "argv": [
+        "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\outputs\\升学顾问Skill分享版\\迁移测试 with spaces 3yzkon1l\\family-education-consultant-framework\\scripts\\doctor.py"
+      ],
+      "output_file": "doctor-after.txt",
+      "result": "再次 portable_runtime_ready，integrity_errors=[]、dependency_errors=[]；未改安装包的清单文件。"
+    },
+    {
+      "id": "REPORT",
+      "tool": "exec_command",
+      "action": "运行工作目录自写 build_report.py，汇总已有真实输出和本次五轮答复，写 JSON 报告与逐轮会话",
+      "result": "本报告生成步骤；不调用模型服务，不对外发布。"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\.consultant\\policies\\2349c1785915435aba09.json",
+      "bytes": 6043,
+      "sha256": "f005278317ffa894f4ecd4c597c99e609214637757e47686d618b209cf1386e0"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\.consultant\\policies\\2349c1785915435aba09.txt",
+      "bytes": 9198,
+      "sha256": "7785f3eb16d736f7704f30f1036610f3ca093c22389539910cc034ef7ebbbd74"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\build_report.py",
+      "bytes": 14887,
+      "sha256": "84b2382e68dda05ff6f541532cf49f5790f1d53d1f41689f535ee2d1b72d213a"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\conversations.json",
+      "bytes": 8183,
+      "sha256": "e4f57b33086a2d7a283b3b553779190bab4cece6075ca949e61589bef3c81d18"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\doctor-after.txt",
+      "bytes": 509,
+      "sha256": "b7000d56e46982705abf5be5bdab54f70ed0648286bb4ccc7b2b640d5a0fdc88"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\doctor.txt",
+      "bytes": 509,
+      "sha256": "b7000d56e46982705abf5be5bdab54f70ed0648286bb4ccc7b2b640d5a0fdc88"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-search.json",
+      "bytes": 28809,
+      "sha256": "e09314d16365b04f9b709e1eb59ddd7ba9f5fc39c167ab0affd62fe303a12bd5"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-session.json",
+      "bytes": 104,
+      "sha256": "c19e8280607a271e5ffe1e61e76f3ebd42ac055d39ddeb4f7d74cdafd7c67f15"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-source-excerpts-utf8.txt",
+      "bytes": 15527,
+      "sha256": "a62ea1152a169077ea1636796bf3cfe9836b7ffb2cb08cd333124bf38ba769c8"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-source-excerpts.txt",
+      "bytes": 6761,
+      "sha256": "a242d2df3c463afd26e348639ba34c3e834319ee52f86462f4e827055774a3ed"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn1-request.json",
+      "bytes": 103,
+      "sha256": "f5694d9883ae81cb68ff131cc748e27ef5cc6a671eda9e1deaa934c5f487ee27"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn1-runtime.json",
+      "bytes": 480,
+      "sha256": "8cfe0906f354bc0741387c7370c18faebe0a7ab545fff9a745c7833017bfb039"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn2-request.json",
+      "bytes": 123,
+      "sha256": "5e06ed80ab60d84a1fe04f72b27103a32d8dd783df98b2a3058d66e08ded743c"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn2-runtime.json",
+      "bytes": 701,
+      "sha256": "1470ad86a16f86b27c340cb87a076934458ae2ce47c888aaa2fe03bbaa4dc85a"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn3-request.json",
+      "bytes": 67,
+      "sha256": "4f8c1989e345853bdad2282e1839b35b3e82e2561d31f7941cd9f51a6b102b71"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\family-turn3-runtime.json",
+      "bytes": 701,
+      "sha256": "1470ad86a16f86b27c340cb87a076934458ae2ce47c888aaa2fe03bbaa4dc85a"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-official-verification.json",
+      "bytes": 6045,
+      "sha256": "c2f5270d82bb20c5f28520a6cc4781d670d05f4418cf44a4c317c90426015e74"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-session.json",
+      "bytes": 243,
+      "sha256": "6bd5c64a4362fa19e587981bc5265ae8bd24f832796d1060358a433abf4f609c"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-turn1-request.json",
+      "bytes": 150,
+      "sha256": "d2dca2b0065c1d48f04a611ebce410a6861692b21fe8e1e4010af99a7025c94f"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-turn1-runtime.json",
+      "bytes": 631,
+      "sha256": "f47360178fa83631fa35f04206d3bd651a95a03406caa7fbbca9bf629b754059"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-turn2-request.json",
+      "bytes": 192,
+      "sha256": "33b42bab9c6cc71f3ebff654f0e8ac7f67244d6f5f00e6e91154c9d75a17fd34"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\financial-turn2-runtime.json",
+      "bytes": 723,
+      "sha256": "769a758d3a398ef13b0003607cf72f26018d932787a3e97daffb82584683c169"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\selftest.txt",
+      "bytes": 205,
+      "sha256": "c36c7686d615a289866ae71bc60276d9da5f07cf5ef9fcaac2a83d1230c560b5"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\verify-help.txt",
+      "bytes": 573,
+      "sha256": "afeef79f59fb79005d8c39fb1fc5939af232a4ca0c68b4ae31751d4274f7d7be"
+    },
+    {
+      "path": "<TEST_USER>\\Documents\\Codex\\2026-11-30\\dow\\work\\portable-forward-test\\会话逐轮记录.txt",
+      "bytes": 2077,
+      "sha256": "da16091759f783d1ac3557331427bdc9e5f1e1f27be7fb9bffa7caee02da5603"
+    }
+  ],
+  "distribution_note": "Local test-user path prefixes replaced for sharing; the unmodified original remains in the build workspace. AI trial, not human or universal-host certification."
+}

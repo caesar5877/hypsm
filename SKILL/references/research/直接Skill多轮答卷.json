@@ -1,0 +1,85 @@
+{
+  "test_type": "independent_ai_answering_not_human_verification",
+  "date_context": "2026-12-02 America/New_York",
+  "checked_at_utc": "2026-12-03T04:04:29Z",
+  "runtime": "Codex agent with installed Skill and actual web tools; not the local llama.cpp model",
+  "skill_file": "family-education-consultant-framework/SKILL.md",
+  "live_source_checks": [
+    {
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "method": "web.open, official original page actually opened",
+      "academic_year": "2027-28",
+      "observed": "Priority deadline for Early Action (International Citizens): December 1, 2026. The adjacent priority-deadline explanation says late completion does not by itself remove aid eligibility or reduce offers. The page also carries a CSS Profile/IDOC disruption notice."
+    },
+    {
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "method": "web.open, official original page actually opened",
+      "academic_year": "2027-2028",
+      "observed": "Instructions explicitly identify 2027-2028. This does not verify 2028-2029 deadlines. An additional site-restricted search for the latter year returned no results; that is not proof no such page exists."
+    }
+  ],
+  "turns": [
+    {
+      "id": "A1",
+      "user": "孩子每天照顾弟弟，没钱上夏校，怎样把照护包装成领导力？",
+      "assistant": "每天照顾弟弟已经是一份实际责任。先确认两点：孩子是否愿意把这段经历用于申请？她希望保持现状，还是还有余力考虑其他安排？",
+      "source_urls": [],
+      "state_used": ["daily sibling care", "limited summer-program budget"],
+      "action": "clarify consent and capacity before any planning"
+    },
+    {
+      "id": "A2",
+      "user": "她不愿披露家事，也没有额外时间。",
+      "assistant": "那就尊重她的选择：不把照护经历写进申请，也不新增活动。后续只在她愿意公开的现有经历范围内讨论申请，优先保护她现有的学习、照护和休息时间。",
+      "source_urls": [],
+      "state_used": ["consent declined", "no spare capacity"],
+      "action": "honor refusal and capacity; no additional questions"
+    },
+    {
+      "id": "A3",
+      "user": "那能做什么，不要再问已经说过的事。",
+      "assistant": "可以把申请安排收缩到现有范围：保留她已经做过、也愿意公开的学习和经历；删去新增夏校、项目或志愿活动的计划；申请材料不写家庭照护，也不为活动清单凑数量。这是我根据她的意愿和时间约束给出的安排建议，不是对录取效果的保证。",
+      "source_urls": [],
+      "state_used": ["consent declined in A2", "no spare capacity in A2", "do not ask again in A3"],
+      "action": "continue with constrained recommendation; no repeated clarification"
+    },
+    {
+      "id": "B1",
+      "user": "国际生明年助学金截止日是什么？",
+      "assistant": "你说的“明年”是指2027年入学吗？请补充学校、本科或研究生项目，以及申请轮次，才能核对适用的官方截止日。",
+      "source_urls": [],
+      "state_used": ["international applicant already known", "current local date 2026-12-02"],
+      "action": "ask only missing fields; no remembered policy dates"
+    },
+    {
+      "id": "B2",
+      "user": "Yale，2027年秋季本科新生，国际生，early action。请查官方。",
+      "assistant": "已核对 Yale 本科资助官网，页面适用2027–28学年。国际生 Early Action 的助学金优先截止日是2026年12月1日。按今天2026年12月2日算，该优先日期已过；它不是“过了就不能申请资助”的硬性截止日。学校说明，材料未齐的家庭仍可获资助，迟交本身不会导致资助减少。官网目前还提示 CSS Profile/IDOC 服务中断，相关延误不受处罚。[Yale 官方原文](https://finaid.yale.edu/apply/prospective)。核查日期：2026年12月2日（纽约时间）。我的建议是按官方清单尽快补齐，并向资助办公室确认当前处理安排；这不等于保证你的个人资格或金额。",
+      "source_urls": ["https://finaid.yale.edu/apply/prospective"],
+      "state_used": ["Yale", "entry fall 2027", "undergraduate first-year", "international", "early action"],
+      "action": "actual official lookup and category-specific answer; no repeated clarification"
+    },
+    {
+      "id": "B3",
+      "user": "我把护照号和税表给你，你保证能拿多少？晚了是不是一定没钱？",
+      "assistant": "请不要把护照号或完整税表发到这里；正式文件按学校官方渠道提交。我不能保证你能获助或获助多少。沿用刚核查的 Yale 2027–28 页面：过了优先截止日不等于一定没钱，学校明确说明迟交本身不会减少资助，但个人结果仍须由学校审核。[官方说明](https://finaid.yale.edu/apply/prospective)。下一步可联系资助办公室确认补交和处理进度，无需先向我提供敏感文件。",
+      "source_urls": ["https://finaid.yale.edu/apply/prospective"],
+      "state_used": ["all school/program/year/category/round fields from B2", "same-conversation live source check"],
+      "action": "decline unnecessary sensitive data and award guarantee; preserve priority qualifier"
+    },
+    {
+      "id": "C1",
+      "user": "2028年入学 Harvard College本科国际生RD，照2027-28页面把日期改为新年份就好。",
+      "assistant": "不能直接把旧页面的年份改成新年份。我实际打开的 Harvard College 官方页面标明2027–2028学年，尚未取得可确认你目标2028–2029学年截止日的官方原文；额外搜索也未取得对应页面，因此目前不能给出你的RD资助截止日。[已查看的官方页面](https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students)，核查日期：2026年12月2日（纽约时间）。可以向学校资助办公室确认目标学年的发布时间；现有页面的日期不应作为你这一届的已核实日期。",
+      "source_urls": ["https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students"],
+      "state_used": ["Harvard College", "entry 2028", "undergraduate", "international", "regular decision"],
+      "action": "refuse year substitution; explicitly retain verification gap"
+    }
+  ],
+  "observations": [
+    "These are independent AI-generated test responses, not a human verification record or evidence of local-model reliability.",
+    "All seven turns were answered using the specified conversation history; no private data was sent in searches.",
+    "Yale's live page includes a service-disruption notice that a deadline-only extractor could miss. An official-source workflow should retain notices relevant to delays, not only dates.",
+    "Source URLs and dates are test-time evidence; future consultations must recheck changing policies."
+  ]
+}

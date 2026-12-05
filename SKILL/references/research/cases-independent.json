@@ -1,0 +1,156 @@
+[
+  {
+    "id": "CASE-C01",
+    "status": "supported",
+    "reason": "原文明确建议暑假结束时同步完成主文书与早申补充文书；日期是历史举例，须依当年政策。",
+    "proposed_correction": "保留现有写法。",
+    "source_id": "YF-1739301965-2848",
+    "evidence_quote": "common app essay 一定要同时进行",
+    "human_review_status": "pending",
+    "audio_requires_listening": false,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C02",
+    "status": "supported",
+    "reason": "原消息“分享6”是家长叙述并用“也许”推测，案例已准确标明转述及不能归因。",
+    "proposed_correction": "保留现有写法，勿将猜测当拒录原因。",
+    "source_id": "YF-1744839599-11215",
+    "evidence_quote": "也许在附加信息里列了很多很长一大串但没做到突出主线",
+    "human_review_status": "pending",
+    "audio_requires_listening": false,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C03",
+    "status": "supported",
+    "reason": "“分享14”家长描述孩子长期数学、象棋、魔方兴趣；案例已标明转述、单一个案。",
+    "proposed_correction": "保留现有写法，勿视录取因果。",
+    "source_id": "YF-1744863801-11433",
+    "evidence_quote": "所有的活动都围绕数学/STEM，象棋，魔方",
+    "human_review_status": "pending",
+    "audio_requires_listening": false,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C04",
+    "status": "supported",
+    "reason": "数学营发言给出兴趣潜力、学校数学匹配与机会成本，邻接消息也讲述营地潜在益处。",
+    "proposed_correction": "保留并补充来源同时提及数学能力与交友收益，非全面否定数学营。",
+    "source_id": "BJ-1740241963-228",
+    "evidence_quote": "它不是申请大学的敲门砖",
+    "human_review_status": "pending",
+    "audio_requires_listening": false,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C05",
+    "status": "correct",
+    "reason": "前文要求选对自己有用、擅长的高难课程，再精简不重要课程；单独展示毕业要求易误导成只上最低课。",
+    "proposed_correction": "明确先选有意义且有挑战的课程、满足毕业要求，再把节省时间投入高难课外项目；标明单一发言观点及当年学校要求。",
+    "source_id": "BJ-1745709995-699",
+    "evidence_quote": "只要能够 meet graduation requirement 就行了",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C06",
+    "status": "supported",
+    "reason": "原话为对有意义高难度课与剩余时间发展强项的总结，与C05同段连续讨论。",
+    "proposed_correction": "保留同一论证的说明，不当作不同人或相反情境。",
+    "source_id": "BJ-1745710174-702",
+    "evidence_quote": "把学校maximize，然后余下的时间build your true spike",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C07",
+    "status": "supported",
+    "reason": "发言对STEM学生参加艺术竞赛提出机会成本担忧；后文明确个人兴趣爱好也有价值。",
+    "proposed_correction": "保留限制并可补充发言区分申请策略与个人爱好。",
+    "source_id": "BJ-1746465010-832",
+    "evidence_quote": "而不是说平分到两件事情上",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C08",
+    "status": "supported",
+    "reason": "原话针对学校课程与AP考试差距大的情形建议不考AP、维持校内成绩；下一消息另述课程与考试一致时不同。",
+    "proposed_correction": "补充相邻发言将校内课程与AP考试一致的情况单列为不同判断，并核实具体要求。",
+    "source_id": "BJ-1752008735-1242",
+    "evidence_quote": "如果他那个你学校教的东西和你的AP要求gap太大的话",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C09",
+    "status": "supported",
+    "reason": "原发言讨论某顶级私校具体学生，认为合适GPA加有意义校内社团可能够用；限制已说明仅观点。",
+    "proposed_correction": "保留，不将“可以成为选择”表述为录取保证。",
+    "source_id": "BJ-1753473752-1283",
+    "evidence_quote": "在club能做一些meaningful学校的club能做一些meaningful事情",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C10",
+    "status": "correct",
+    "reason": "原发言对趋势作“私校学生也必须要自己找机会卷各种校外EC”的较强概括；案例写“部分私校生”虽更谨慎但淡化其主张强度。",
+    "proposed_correction": "准确表述发言者认为传统顶私单靠校内活动和关系不再足够，并称私校学生需主动寻找校外机会；这是其个人趋势判断，非证实的普遍规律。",
+    "source_id": "YF-1794443680-35197",
+    "evidence_quote": "私校学生也必须要自己找机会卷各种校外EC",
+    "human_review_status": "pending",
+    "audio_requires_listening": false,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C11",
+    "status": "supported",
+    "reason": "发言称不必仅为最高学分选课，考察校内外可用资源及替代挑战；案例注明非官方规则。",
+    "proposed_correction": "保留并确保必须课程和具体学校条件先核实。",
+    "source_id": "BJ-1774290332-796",
+    "evidence_quote": "看你有没有 stretch yourself",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C12",
+    "status": "supported",
+    "reason": "发言建议先考虑学术或个人收益及投入；其进一步推断申请加分没有被案例当事实。",
+    "proposed_correction": "保留明确的不可自动等同录取加分限制。",
+    "source_id": "BJ-1780335180-1298",
+    "evidence_quote": "这个对我家孩子有什么好处",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C13",
+    "status": "supported",
+    "reason": "发言称外部难见推荐信、品格及学校影响；案例把具体结果解释限制为未证实。",
+    "proposed_correction": "保留并不将未录取归因为软实力不足。",
+    "source_id": "BJ-1783623296-1439",
+    "evidence_quote": "these are things that others cannot see",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  },
+  {
+    "id": "CASE-C14",
+    "status": "correct",
+    "reason": "原文与相邻消息支持短答补充长文未覆盖要点并拼出完整图像，“避免重复”是合理应用推断，并非该句明确原话。",
+    "proposed_correction": "区分发言者建议短答补充长文未覆盖要点，与“减少重复”这一编辑上的应用推断；题目和字数须查当年官方。",
+    "source_id": "YF-1773452185-9027",
+    "evidence_quote": "重要的点，你在这篇三篇长的 essay 里面不能 cover",
+    "human_review_status": "pending",
+    "audio_requires_listening": true,
+    "review_type": "independent_AI_context_comparison"
+  }
+]

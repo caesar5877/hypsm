@@ -1,0 +1,156 @@
+[
+  {
+    "id": "W1-0001",
+    "status": "correct",
+    "reason": "主张的兴趣、优势、深度与领导力有出处，但“深度而非广度”及策略“高度依赖”是额外概括，页面未给出策略效果数据。",
+    "corrected_insight": "作者建议依学生的兴趣与长处选择有深度、可能发挥优势的项目，并展示领导力与影响力。",
+    "corrected_limit": "这是作者经验主张，不是统一招生规则；网页没有提供能够验证该方法录取效果的比较数据。",
+    "evidence_quote": "根据自己的爱好选择能胜出的并且有深度的项目来做，同时展现自己的领导力和影响力，从容淡定得打造属于自己的品牌。",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0002",
+    "status": "correct",
+    "reason": "“不监督、非全权代理”与同页家长代理和监督执行服务直接冲突；对缺乏自驱力及家长控制欲的效果判断也无据。",
+    "corrected_insight": "作者表示重视学生态度及家长教育理念匹配。具体服务包括提供方向的顾问模式，也包括监督执行的家长代理模式，不能一律视为只出策略、不监督。",
+    "corrected_limit": "这是该机构自述的客户与服务匹配条件；不能从自律筛选用语推断其所有服务都排斥需要督促的学生，效果需另行核实。",
+    "evidence_quote": "我不挑学生的程度，但是挑学生的态度，和家长的教育理念。我相信只要孩子自觉上进，家长通情达理，我能做军师帮孩子挑战自己.",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0003",
+    "status": "supported",
+    "reason": "将此归为作者对教学风格匹配的经验判断基本忠实；原文没有提供对所有学生适用的结论。",
+    "corrected_insight": "作者建议选私高时检查教学风格与孩子是否匹配，并认为 Harkness 教学不一定适合自学能力较弱的学生。",
+    "corrected_limit": "保留作者观点的性质，结合具体学生与学校考察；这条摘录不能证明某种教学法对所有学生的实际效果。",
+    "evidence_quote": "学校的教学风格是不是跟孩子匹配。harkness 教学让某些学生受益匪浅，但不一定适合自学能力差的学生。",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0004",
+    "status": "correct",
+    "reason": "“约5门”有出处，且原文明示例外；但“5门都应与专业相关”的组合表达并非原文直接规则，不能拿作现行统一标准。",
+    "corrected_insight": "作者反对为数量而考 AP，并提出代表性考试约5门的个人经验法则，同时明确有例外。",
+    "corrected_limit": "网页中的个人经验并非各校当年的要求；需结合学校课程、目标大学和项目要求核实，不把约5门当上限或保录取条件。",
+    "evidence_quote": "AP考试的数量并不是越多越好，有代表性的考5门左右，能证明自己的实力就够了。",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0005",
+    "status": "correct",
+    "reason": "客户仅表达对一次公益投入的后悔，没有说活动不真实或缺乏连贯性。原候选给该活动添加了未经证实的缺陷。",
+    "corrected_insight": "网站选登的一位家长反馈称，先前某项公益活动投入不少精力，事后认为其优先级选择不合适。",
+    "corrected_limit": "这是一条经网站选择呈现的客户感言，不能确定活动本身价值、真实性或其对录取的影响，也不能据此推断其他学生不该参加。",
+    "evidence_quote": "如果早认识贺老师，就不会参加资助非洲儿童打网球的公益组织，前期投入了不少精力，可惜了",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0006",
+    "status": "correct",
+    "reason": "原文没有量化“大多数学校”，也没有录取率证据；转学院困难是另一限制，不足以推出专业选择“至关重要”的普遍判断。",
+    "corrected_insight": "作者认为应按学生兴趣、活动和奖项选择合适学院或方向，不应只为避开热门专业而填写冷门专业；同时提醒部分学校转学院困难。",
+    "corrected_limit": "所填专业是否影响录取或能否转入某项目，必须按具体学校、学院、专业和当年规则核实；本文个案不证明专业标签没有影响。",
+    "evidence_quote": "申请表上填的专业对录取结果的影响非常小，甚至没有作用。以前有学生为了避免竞争激烈的计算机和生物专业，选择了海洋科学和心理学，都没有帮到忙。",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0007",
+    "status": "correct",
+    "reason": "质量与独特细节的建议有据，但“给录取减分”的具体因果仅为作者观点；原限制把招生官容忍度差异写成了未证实的事实。",
+    "corrected_insight": "作者建议额外推荐信选择真正了解学生、能写出不同优点并提供细节的人，重视新增信息而非信件数量，并警告冗余材料可能分散注意。",
+    "corrected_limit": "没有学校层面的证据证明某封额外推荐信会造成录取减分；是否接受及允许多少额外材料，应查具体学校现行要求。",
+    "evidence_quote": "没有分量的推荐信占用招生办读材料人的时间，在规定时间内不能仔细的看你别的必要材料，反而会给录取减分。",
+    "source_url": "https://bingjincounseling.web.app/",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0008",
+    "status": "correct",
+    "reason": "页面说明愿与自律学生及合理家长合作，但“仅接受”及排斥其他客户推断过强；同页还提供帮助需要监督学生的 Parent Proxy。",
+    "corrected_insight": "英文页表达作者愿与自律学生、期望合理的家长合作；具体适配仍需结合 Advisor Role 与 Parent Proxy 等服务说明。",
+    "corrected_limit": "不能据这一句推断所有客户准入标准或其他学生会被排斥；英文服务页标示不是最新，实际规则需再确认。",
+    "evidence_quote": "I work with self-disciplined students and reasonable/realistic parents.",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0009",
+    "status": "correct",
+    "reason": "“态度决定成绩”将一句经验性口号提升为因果方法论，且“从分数提升转向”不符页面仍提供学业和考试支持的内容。",
+    "corrected_insight": "作者在介绍咨询立场时表示，相比学生当下成绩，更重视其学习态度；这一表述不等于放弃学业和考试目标。",
+    "corrected_limit": "关于坚定态度会带来好成绩是作者自述，页面没有因果验证，不能把态度视为产生好成绩的充分条件。",
+    "evidence_quote": "I focus on each student’s attitude rather than their grades (a determined attitude produces good grades).",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0010",
+    "status": "correct",
+    "reason": "信息不是最新并建议看中文页是明确事实；“核心服务或案例可能仅在中文界面更新”进一步推断了未说明的更新机制。",
+    "corrected_insight": "英文页的高中服务与大学申请服务段落明确提示该页并非最新，并建议能读中文者转到中文版本。",
+    "corrected_limit": "该提示说明英文服务信息需要再次确认，不证明任何版本现时完整准确，也不证明只有中文会更新。",
+    "evidence_quote": "This page is not most up-to-date. If you can read Chinese, please switch to Chinese version.",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0011",
+    "status": "correct",
+    "reason": "服务内容概括基本对应，但“十份申请后具备全部素材”只能作为作者服务承诺或判断，不能作已验证结论；英文页时效限制不可丢。",
+    "corrected_insight": "英文页描述指派文书导师处理前十所申请学校的文书（UC系统计一所），多轮修改，重要文书可由多位导师审阅。",
+    "corrected_limit": "这是该机构英文页中的服务说明，且页面提示并非最新；十份申请后能否处理新增学校文书是作者判断，不是所有学生均满足的事实。",
+    "evidence_quote": "assigning an essay tutor who is responsible for polishing up to ten school essays (the UC system counts as one).",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0012",
+    "status": "supported",
+    "reason": "面试为必需步骤、最长45分钟与原文直接对应；适用对象仅为该作者的潜在客户。",
+    "corrected_insight": "英文页说明潜在学生须参加一次最长45分钟的访谈，以了解是否适合合作。",
+    "corrected_limit": "这是页面描述的咨询流程，不是行业或申请大学的一般规定；实际时长与流程需向服务方确认。",
+    "evidence_quote": "Up to 45 minutes interview with the potential the student is mandatory.",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0013",
+    "status": "supported",
+    "reason": "双向了解和团队合作目的有直接出处；与后文不作具体规划的范围一致。",
+    "corrected_insight": "作者把初次访谈的目的界定为双方互相了解、判断能否作为团队合作。",
+    "corrected_limit": "作者表示因为尚不了解学生情况，该次访谈只处理咨询合作的安排，不制定具体课程、活动或申请形象方案。",
+    "evidence_quote": "The purpose of this interview is for both parties to know each other better, whether we can work together as a team.",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "W1-0014",
+    "status": "correct",
+    "reason": "原文界定该作者此次访谈范围，未列举费用，也未宣称全行业“严禁”提供学术策略；需要保留主体和情境。",
+    "corrected_insight": "作者说明在尚不了解学生情况的这次访谈中，只回答咨询合作安排相关问题，不制定具体课程、活动或申请形象方案。",
+    "corrected_limit": "这是作者对该次访谈的服务范围限定，不是其他顾问都必须遵循的规范；不添加原文未列出的具体事项。",
+    "evidence_quote": "this time can only be used to answer questions related to counseling logistics and cannot be used to make specific course or activity plan or portfolio design for students.",
+    "source_url": "https://bingjincounseling.web.app/index-english.html",
+    "review_method": "independent_AI_source_comparison",
+    "human_verified": false
+  }
+]

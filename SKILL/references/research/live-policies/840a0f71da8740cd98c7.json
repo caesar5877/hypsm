@@ -1,0 +1,75 @@
+{
+  "status": "official_page_with_matching_academic_year",
+  "request": {
+    "school": "Harvard",
+    "entry_year": 2027,
+    "level": "undergraduate",
+    "applicant": "international",
+    "round": "regular-decision"
+  },
+  "source_url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+  "requested_url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+  "official_domain": "college.harvard.edu",
+  "checked_at_utc": "2026-12-03T04:06:21+00:00",
+  "source_sha256": "7785f3eb16d736f7704f30f1036610f3ca093c22389539910cc034ef7ebbbd74",
+  "academic_year_evidence": [
+    "The instructions below are for the 2027-2028 school year."
+  ],
+  "deadline_tables": [
+    {
+      "caption": "Financial Aid Application Deadlines",
+      "rows": [
+        [
+          "",
+          "Restrictive Early Action and QuestBridge Match",
+          "Regular Decision",
+          "Transfer"
+        ],
+        [
+          "CSS Profile",
+          "November 1",
+          "February 1",
+          "March 1"
+        ],
+        [
+          "FAFSA",
+          "November 1",
+          "February 1",
+          "March 1"
+        ],
+        [
+          "IDOC",
+          "November 1",
+          "February 1",
+          "March 1"
+        ]
+      ]
+    }
+  ],
+  "official_text_blocks": [
+    "The process to apply for financial aid is essentially the same for all prospective students. Regardless of your citizenship or when you are applying, you will need to submit a CSS Profile and an IDOC Packet.",
+    "US Citizens and Permanent Residents will also need to submit the FAFSA, the Free Application for Federal Student Aid. The FAFSA is a free form and if you only wish to apply for federal aid it is the only form you need to submit.",
+    "Deadlines",
+    "FAQs about Deadlines",
+    "How can I make this process easier? Keep a file with prior and current year wage statements, pay stubs, and tax documents. File your taxes as early as you can. US Citizens, be sure to double check your SSN on all submissions. Always use your full, legal name. No nicknames in financial aid!",
+    "Keep a file with prior and current year wage statements, pay stubs, and tax documents. File your taxes as early as you can. US Citizens, be sure to double check your SSN on all submissions. Always use your full, legal name. No nicknames in financial aid!",
+    "What if I'm an international student? International students are eligible for the same amount of aid as US students. If your parents file an income tax document in their country, you will submit that as part of the financial aid process. Make sure to translate the document to English. You don’t need an official translation - usually students will write the translation on the document themselves. If your parents don’t file an income tax document, submit a wage statement, pay slip, or letter from their employer(s) stating their annual income.",
+    "What if I'm an international student?",
+    "International students are eligible for the same amount of aid as US students. If your parents file an income tax document in their country, you will submit that as part of the financial aid process. Make sure to translate the document to English. You don’t need an official translation - usually students will write the translation on the document themselves. If your parents don’t file an income tax document, submit a wage statement, pay slip, or letter from their employer(s) stating their annual income.",
+    "The CSS Profile has a built in fee waiver for US students , based on their financial circumstances. If you are an international student who cannot afford the CSS Profile fee, or if you live in a country from which the College Board cannot process payments, you may follow this alternate set of instructions .",
+    "The FAFSA is a free form that determines your eligibility for federal aid. Only students who are US Citizens, Permanent Residents, or other eligible non-citizens will file the FAFSA.",
+    "Parents’ 2025 income tax document for both parents : for US students, this is usually the signed 1040 Federal Income Tax Return with all pages and schedules, including W-2 Forms. For many international students, this will be whatever documentation of income and taxes paid your parents submit to their national government (which may be two separate documents in your country). If your parents do not file tax returns, please submit a Tax Non-Filer Statement , and whatever documentation they do have, such as a wage statement, salary certificate, or letter from their employer(s) stating annual income.",
+    "Late Tax Filing If your parents file for an extension or won’t be able to file taxes by the application deadline, sit tight and submit them whenever they become available. Obviously, it’s better to file early, but a late application just pushes back when you get your financial aid decision - it does not affect your eligibility for aid.",
+    "If your parents file for an extension or won’t be able to file taxes by the application deadline, sit tight and submit them whenever they become available. Obviously, it’s better to file early, but a late application just pushes back when you get your financial aid decision - it does not affect your eligibility for aid."
+  ],
+  "site_notices": [],
+  "source_text_file": "references/research/live-policies/840a0f71da8740cd98c7.txt",
+  "limits": [
+    "This is source evidence, not a personal aid award or eligibility determination.",
+    "Match applicant category and application round before selecting a date.",
+    "Do not turn a month/day without a year into a fully dated deadline.",
+    "If the academic year is unconfirmed, do not present dates as applicable to the requested entry year.",
+    "Page-level year evidence does not rule out stale or conflicting sections; retain conflicts.",
+    "Notice extraction is heuristic; inspect the whole official page for exceptions and updates."
+  ]
+}

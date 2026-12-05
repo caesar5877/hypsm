@@ -1,0 +1,33 @@
+{
+  "scope": "9项核心方法和14张案例卡",
+  "items": [
+    "CORE-001",
+    "CORE-002",
+    "CORE-003",
+    "CORE-004",
+    "CORE-005",
+    "CORE-006",
+    "CORE-007",
+    "CORE-008",
+    "CORE-009",
+    "CASE-C01",
+    "CASE-C02",
+    "CASE-C03",
+    "CASE-C04",
+    "CASE-C05",
+    "CASE-C06",
+    "CASE-C07",
+    "CASE-C08",
+    "CASE-C09",
+    "CASE-C10",
+    "CASE-C11",
+    "CASE-C12",
+    "CASE-C13",
+    "CASE-C14"
+  ],
+  "status": "user_confirmed_no_issue",
+  "confirmation": "都没问题",
+  "confirmed_by": "用户",
+  "time": "2026-12-02T22:27:41-05:00",
+  "note": "用户确认结果；未说明是否逐段核听，不能据此记为每段均已核听。"
+}

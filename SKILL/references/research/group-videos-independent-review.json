@@ -1,0 +1,96 @@
+{
+  "method": "独立AI逐项对照字幕；不是人工审核或事实独立验证",
+  "items": [
+    {
+      "source_id": "youtube-5dxCOxxTvBc",
+      "chunk": "0000",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "Bechtel International Student Center for ISO check-in.",
+      "status": "修正",
+      "corrected_insight": "演讲者回忆国际学生初抵校园时前往国际学生中心办理报到，并坦言当时感到害怕。",
+      "corrected_limit": "这是个人校园经历；不能由此认定任何学校当前报到流程、签证条件或合法身份要求。",
+      "reason": "原候选将个人经历泛化为维持身份的政策要求，未获原文支持。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-5dxCOxxTvBc",
+      "chunk": "0000",
+      "item_index": 1,
+      "index_base": 0,
+      "quote": "an RA who guided you to resources when it got too tough",
+      "status": "修正",
+      "corrected_insight": "演讲者回忆，在困难时，宿舍助理曾引导学生寻找资源；她将其与同学和朋友的支持并列。",
+      "corrected_limit": "这是演讲者描述的校园支持经历；不推定所有学校的宿舍助理职责或具体转介流程。",
+      "reason": "原候选增加了普遍性行为规范和专业转介流程，原文并未说明。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-n6XStr7ErSg",
+      "chunk": "0001",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "Choose the important over the urgent.",
+      "status": "修正",
+      "corrected_insight": "演讲者分享自己面对困难问题时重视重要事务甚于紧急事务的原则，并以即时消息和冲动举例。",
+      "corrected_limit": "这是演讲者的个人建议；何为重要、如何应对紧急情况需结合具体场景，不是教育顾问原话。",
+      "reason": "原候选扩展到组织目标和危机场景，需明确是个人观点并避免无据归因。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-n6XStr7ErSg",
+      "chunk": "0005",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "I wrote \"Pachinko\" because I went to a college tea.",
+      "status": "修正",
+      "corrected_insight": "作家回顾自己的小说创作经历时，将创作与曾参加一次大学茶会联系起来，并描述此后多年持续思考的主题。",
+      "corrected_limit": "这是本人回顾创作经历时的叙述，不证明单次活动必然带来某种创作或申请结果。",
+      "reason": "原候选添加天赋、成功及幸存者偏差，不能作为演讲者所述；应保留后续长时间研究。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-n6XStr7ErSg",
+      "chunk": "0006",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "However, the drugs worked, and I'm fully cured.",
+      "status": "不纳入",
+      "corrected_insight": "演讲者分享个人健康经历及治疗结果。",
+      "corrected_limit": "此段涉及个人医疗经历，与升学顾问方法无直接关联；不是医疗建议，不推断治疗效果或适用人群。",
+      "reason": "原候选将个人治疗叙述外推为医学决策建议，超出顾问能力范围且具有安全风险。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-ii_SoO95daA",
+      "chunk": "0000",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "Academic excellence is by far the most important",
+      "status": "修正",
+      "corrected_insight": "奖学金介绍视频的讲述者称，学术表现是该项目最重要的评估标准；其后还会参考其他条件，例如对公共政策和项目价值观的兴趣。",
+      "corrected_limit": "这是该视频中讲述者对特定奖学金评估的介绍，不代表当前申请季标准，也不保证个人结果；具体资格及评估条件须查当年项目官方原文。",
+      "reason": "核心观点有相邻字幕支持，但必须保留是讲述者对特定项目的陈述，不推为任何学校统一准则。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    },
+    {
+      "source_id": "youtube-W74x0s2Yzfs",
+      "chunk": "0000",
+      "item_index": 0,
+      "index_base": 0,
+      "quote": "you cannot register",
+      "status": "修正",
+      "corrected_insight": "讲者介绍2025–2026赛季ACSL时称，参赛需通过团队报名，而考试主要以个人形式进行；团队可以来自学校社团或校外机构。",
+      "corrected_limit": "这是讲者介绍的特定赛季安排，所用为未经核听的自动字幕；报名资格、组队和赛制应以目标赛季官方规则核对。",
+      "reason": "原文用“mostly”描述考试，需保留程度限定；自动字幕对赛事缩写有误听，依据视频上下文而不是将缩写错误当事实。",
+      "reviewer": "independent_AI",
+      "human_verified": false
+    }
+  ]
+}

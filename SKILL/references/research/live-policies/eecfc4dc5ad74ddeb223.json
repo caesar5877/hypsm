@@ -1,0 +1,42 @@
+{
+  "status": "official_page_with_matching_academic_year",
+  "request": {
+    "school": "Yale",
+    "entry_year": 2027,
+    "level": "undergraduate",
+    "applicant": "international",
+    "round": "early-action"
+  },
+  "source_url": "https://finaid.yale.edu/apply/prospective",
+  "requested_url": "https://finaid.yale.edu/apply/prospective",
+  "official_domain": "finaid.yale.edu",
+  "checked_at_utc": "2026-12-03T04:05:30+00:00",
+  "source_sha256": "22e4167fb3150a5a8a1327397b72f75774e3b4f036cea201d98285258b75cb20",
+  "academic_year_evidence": [
+    "For the 2027-28 Academic Year, Yale requires 2025 income documentation.",
+    "Priority Deadlines, 2027-28 Academic Year"
+  ],
+  "deadline_tables": [],
+  "official_text_blocks": [
+    "Applicants with U.S. Citizenship or who are U.S. Permanent Residents",
+    "Applicants with International Citizenship (Including Canadians)",
+    "Important Notes for U.S. Citizens Living Abroad",
+    "Priority Deadlines, 2027-28 Academic Year",
+    "Early Action (US Citizens and Permanent Residents): November 1, 2026",
+    "Early Action (International Citizens): December 1, 2026",
+    "Important Note about Priority Deadlines",
+    "Our goal is to provide you with a decision about financial aid at the time that you are admitted. Families whose aid applications are incomplete when admissions decisions are released are still eligible for financial aid, and offers will not be reduced because of late submission. Financial aid counselors work to ensure every admitted student has a financial aid offer prior to the admissions reply deadline if an aid application becomes complete.",
+    "Requirements for Applicants With U.S. Citizenship or Who Are U.S. Permanent Residents",
+    "Requirements for Applicants with International Citizenship (Including Canadians)",
+    "International students who are interested  in applying for need-based financial aid should indicate their interest on their admissions application (Common App, Coalition App, or QuestBridge application).",
+    "Please note that Yale College does not accept the International Student Financial Aid Application (ISFAA) in lieu of the required Yale financial aid application forms."
+  ],
+  "source_text_file": "references/research/live-policies/eecfc4dc5ad74ddeb223.txt",
+  "limits": [
+    "This is source evidence, not a personal aid award or eligibility determination.",
+    "Match applicant category and application round before selecting a date.",
+    "Do not turn a month/day without a year into a fully dated deadline.",
+    "If the academic year is unconfirmed, do not present dates as applicable to the requested entry year.",
+    "Page-level year evidence does not rule out stale or conflicting sections; retain conflicts."
+  ]
+}

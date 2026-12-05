@@ -1,0 +1,29 @@
+[
+  {
+    "query": "数学营",
+    "limit": 3,
+    "expected_ids": [
+      "YF-1768788910-1114",
+      "BJ-1740241963-228",
+      "YF-1745007422-11687"
+    ]
+  },
+  {
+    "query": "Turning the Tide",
+    "limit": 3,
+    "expected_ids": [
+      "references/external/sources/D002.txt@0",
+      "references/external/sources/D002.txt@101200",
+      "references/external/sources/D002.txt@98900"
+    ]
+  },
+  {
+    "query": "社区服务",
+    "limit": 3,
+    "expected_ids": [
+      "references/external/sources/V005.txt@0",
+      "references/external/sources/V007.txt@0",
+      "references/external/sources/V010.txt@4600"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "user_statement": "判断都是对的。采用",
+  "decisions": {
+    "433": "保留原文，专名待核",
+    "469": "采用2020年解释；跨片段已有二零+二零年，无需重复写入",
+    "648": "保留原文；不补科研",
+    "678": "保留原文",
+    "703": "保留原文",
+    "721": "保留原文",
+    "762": {
+      "original": "Pen Asian Dance Troop at Pen",
+      "replacement": "Penn Asian Dance Troupe at Penn"
+    }
+  },
+  "audio_human_verified": "用户确认判断，未说明是否逐段核听"
+}

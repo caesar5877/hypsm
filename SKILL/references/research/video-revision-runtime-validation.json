@@ -1,0 +1,151 @@
+{
+  "version": "1.0.1",
+  "date": "2026-12-03",
+  "scope": "Updated video corpus; runtime selftest and source-quote checks on Windows ARM64",
+  "runtime_tests": {
+    "version": "1.0.1",
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "status": "pass"
+  },
+  "quote_verification": {
+    "status": "pass",
+    "videos": 25,
+    "video_analysis_quotes": 196,
+    "all_quotes_match_corrected_sources": true,
+    "special_case_quotes_verified": 4,
+    "changed_chunks_refreshed": 91,
+    "unchanged_chunks_preserved": 22,
+    "video_sources": [
+      {
+        "id": "V001",
+        "quotes": 18,
+        "source_sha256": "08458344b520660f9ee3ff9cd9ce470d1924bf5c799c3adfeaf1704a89f23977"
+      },
+      {
+        "id": "V002",
+        "quotes": 2,
+        "source_sha256": "6b177494ba6bb73dcaf42e5b7de5f1aadfa1a711f3bef9de4a8f234f97d770d0"
+      },
+      {
+        "id": "V003",
+        "quotes": 1,
+        "source_sha256": "9ffde397094466d5685fd5a8847860781b0fa5b1cb0d3389e18feae559434a87"
+      },
+      {
+        "id": "V004",
+        "quotes": 1,
+        "source_sha256": "d7baa5634396491dedd14f7ce0a4b3f0a268487a5718245e2cad1a42dda4c807"
+      },
+      {
+        "id": "V005",
+        "quotes": 1,
+        "source_sha256": "e2c2132b589b4de044ea853d3ea4c966cdf1714eaf9724a047c74aaa1004e6f2"
+      },
+      {
+        "id": "V006",
+        "quotes": 1,
+        "source_sha256": "3ac3dc3104c017300a3498c2a04624454cf66e99fa059b4bd7df7eea85cf7117"
+      },
+      {
+        "id": "V007",
+        "quotes": 2,
+        "source_sha256": "5e6d1ab5061f96b68922c886660322498abc4c284bf13b2f174ee75caeb16c6a"
+      },
+      {
+        "id": "V008",
+        "quotes": 5,
+        "source_sha256": "f963b4f59692ae26d7dcef6baab12a801896a9df6432cb4e9dfa88486a432105"
+      },
+      {
+        "id": "V009",
+        "quotes": 13,
+        "source_sha256": "64b801aa77542e05a71222f7ffbc5f8b319b093c854a5d11d4d8b69b1e13b0db"
+      },
+      {
+        "id": "V010",
+        "quotes": 1,
+        "source_sha256": "9d3034c2eab3fa423246c98a331d934ef8178a7d2139e4486b126aee149d5a99"
+      },
+      {
+        "id": "V011",
+        "quotes": 3,
+        "source_sha256": "83a701c8a611bf811a8295b37f4b241314c70ff21537722cc8843d3b838c8f3d"
+      },
+      {
+        "id": "V012",
+        "quotes": 9,
+        "source_sha256": "f87ae58131cd62dd8096b36c03bd63c8ae7c23a876f5ed1cc612fe003fe7de3e"
+      },
+      {
+        "id": "V013",
+        "quotes": 13,
+        "source_sha256": "504124e95d53cb066cbe0de5f1429fb1a828b821ec141396bd8d09a665e05040"
+      },
+      {
+        "id": "V014",
+        "quotes": 10,
+        "source_sha256": "de1974ace0fb73bf0a4002906fcca113507e036300e0ab1c3693846421b97cfa"
+      },
+      {
+        "id": "V015",
+        "quotes": 9,
+        "source_sha256": "d1b14b8bfed90228be86d19fb0fd391b6044865a885ed33eb4ae2c3f3f051c33"
+      },
+      {
+        "id": "V016",
+        "quotes": 16,
+        "source_sha256": "703869ae51d0bb109e7eb1a4b03c405a8e889e36eea0b05ee9a6f920b049769e"
+      },
+      {
+        "id": "V017",
+        "quotes": 2,
+        "source_sha256": "b43aa64944a8494da69826c0a11b08d6741ad74539366848603cb75ad2087c91"
+      },
+      {
+        "id": "V018",
+        "quotes": 14,
+        "source_sha256": "2e2a1ae44ef4d4e294cca249b4a6b0183c9fa9ba1de7560ce78b1c72c0c8c266"
+      },
+      {
+        "id": "V019",
+        "quotes": 8,
+        "source_sha256": "558b4856a81f42145c4819b79dc9abf8c2648410cc9c2ddba4370acdb576ac38"
+      },
+      {
+        "id": "V020",
+        "quotes": 4,
+        "source_sha256": "cc5a7016e35973739b06327e9ff6fde74b57fc99893007857224fae3d7690c68"
+      },
+      {
+        "id": "V021",
+        "quotes": 12,
+        "source_sha256": "9f4014dd42e0b4218b6edba5781a4b9cbac76e3285c10954c5ff702f80ff3fa4"
+      },
+      {
+        "id": "V022",
+        "quotes": 21,
+        "source_sha256": "829f56d44a3fc13abb4a5b728ea6d76af00245a8a60d0afb708cd098981d7076"
+      },
+      {
+        "id": "V023",
+        "quotes": 21,
+        "source_sha256": "d6978d6727f6fa6a0867cafcf21634aa1a5b5127e0fce27934e0521b9d9c18f8"
+      },
+      {
+        "id": "V024",
+        "quotes": 5,
+        "source_sha256": "ba3c67680f98a83243b02181901f3427e2c7b7ca13931c63dc8b443003ae6e35"
+      },
+      {
+        "id": "V025",
+        "quotes": 4,
+        "source_sha256": "00e6622f01478e0e728fbbcee3eeb3ca8284328648aa36f95d5f9e6baa4e656d"
+      }
+    ],
+    "audio_verified": false
+  },
+  "human_audio_verified": false,
+  "other_operating_systems_executed": false
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CORE-001",
+    "status": "correct",
+    "reason": "C05/C06/C11支持结合可用课程和课外挑战权衡；列时间、心理状态及官方最低要求是顾问的实务扩展，非三条原话。",
+    "proposed_correction": "标明资源清单及身心、官方要求核对为独立咨询扩展；课程减负仅在毕业及目标校要求允许、具体情境合适时考虑。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-002",
+    "status": "correct",
+    "reason": "C04明确营地能力与情绪、替代时间；C07对特定STEM学生主张聚焦；C12问孩子学术或个人收益。费用及主动征询学生是合理扩展，非每项均有直接证据。",
+    "proposed_correction": "注明费用、学生意愿和非申请收益为实务扩展；不要把避免不合适数学营当作反对所有跨领域兴趣。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-003",
+    "status": "supported",
+    "reason": "C03为转述家庭坚持既有兴趣，C07讨论聚焦机会成本，C12询问孩子收益；探索与复盘明确标为延伸，未强称是原话。",
+    "proposed_correction": "保持探索策略为推断而非必需年级规则，并注明C03为转载家庭经验。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-004",
+    "status": "correct",
+    "reason": "C01直接建议主文书与早申补充文书同步；C14是长短答分配。统一表、推荐信、考试、缓冲和可复用稿是新建工作流，未直接见于所引材料。",
+    "proposed_correction": "保留并行文书有据部分，表格、推荐信、考试、缓冲及可复用稿标为本顾问操作性扩展；截止日来自当年官方来源。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-005",
+    "status": "correct",
+    "reason": "C14支持长短文分工；C03家长转载示例称孩子坚持自选题；C02仅是家长对结果的猜测，不能证明主线决定录取。“经历、动机、反思、贡献的证据图”是应用扩展。",
+    "proposed_correction": "明确证据图为顾问推演，避免把C02的家长猜测写为因果或顾问本人经历；建议材料互补并保留孩子声音。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-006",
+    "status": "correct",
+    "reason": "C02为转载家庭提出不确定猜测；C13讲者承认外人看不到部分材料，但随后对未录取软实力和成功者值得下了较肯定判断。来源不直接支持其全部谨慎推理。",
+    "proposed_correction": "将拆分事实、猜测、未知以及不作单因归责明确标为本顾问对证据不足的审慎处理，并如实保留C13发言者原本的推测及过于确定的立场。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-007",
+    "status": "correct",
+    "reason": "C05与C06是同一连续发言的例子与总结，不是相互独立的不同安排；C11另次说明学校和社区资源中的挑战。",
+    "proposed_correction": "改写为同一连续案例及另一处独立发言；可持续性和官方硬条件属于额外风险控制，不是原话。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-008",
+    "status": "correct",
+    "reason": "C04营地匹配及心理落差、C07个案的时间取舍、C12学术或个人收益可以支持该框架；费用比较、短期收益及压力边界是咨询扩展。",
+    "proposed_correction": "保留框架，标明费用比较与短期收益限制是顾问推断；尤其不要视低校内数学成绩必然排除营地的结论为事实。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  },
+  {
+    "id": "CORE-009",
+    "status": "correct",
+    "reason": "C02是家长对原因的猜测，C13说明部分信息不可见，却也对软实力和成功案例做未经证实的肯定判断；反事实和可靠反馈条件是本顾问推论。",
+    "proposed_correction": "区分发言者原有判断与本顾问对信息不完整的审慎规则；有可靠学校反馈时更新判断，但不伪称来源本身给出该规则。",
+    "review_method": "independent_ai_source_comparison",
+    "human_verified": false
+  }
+]

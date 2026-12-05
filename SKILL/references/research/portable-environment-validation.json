@@ -1,0 +1,167 @@
+{
+  "version": "1.0.0",
+  "test_kind": "single-machine clean-environment and relocation checks",
+  "system": "Windows",
+  "architecture": "ARM64",
+  "python": "3.13.17",
+  "physical_machines_tested": 1,
+  "other_os_executed": false,
+  "checks": [
+    {
+      "check": "clean_environment_relocated_doctor",
+      "passed": true,
+      "details": {
+        "version": "1.0.0",
+        "status": "portable_runtime_ready",
+        "integrity_errors": [],
+        "dependency_errors": [],
+        "python_compatible": true,
+        "host_requirements_not_automatically_verified": [
+          "Skill activation and file/script access",
+          "Conversation state persistence",
+          "Live official source search or verified URL access for changing policy"
+        ],
+        "meaning": "Package/dependency checks only; run the acceptance suite and host smoke scenarios before claiming full integration."
+      }
+    },
+    {
+      "check": "clean_environment_acceptance",
+      "passed": true,
+      "details": {
+        "version": "1.0.0",
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "status": "pass"
+      }
+    },
+    {
+      "check": "missing_dependencies_explicitly_not_ready",
+      "passed": true,
+      "details": {
+        "status": "not_ready",
+        "missing_count": 8
+      }
+    },
+    {
+      "check": "same_retrieval_in_original_and_relocated_clean_environment",
+      "passed": true,
+      "details": [
+        {
+          "query": "数学营",
+          "identical_ids": [
+            "YF-1768788910-1114",
+            "BJ-1740241963-228",
+            "YF-1745007422-11687"
+          ]
+        },
+        {
+          "query": "Turning the Tide",
+          "identical_ids": [
+            "references/external/sources/D002.txt@0",
+            "references/external/sources/D002.txt@101200",
+            "references/external/sources/D002.txt@98900"
+          ]
+        },
+        {
+          "query": "社区服务",
+          "identical_ids": [
+            "references/external/sources/V005.txt@0",
+            "references/external/sources/V007.txt@0",
+            "references/external/sources/V010.txt@4600"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "five_persisted_turns_identical_after_relocation",
+      "passed": true,
+      "details": [
+        {
+          "turn": 1,
+          "route": "clarify",
+          "missing": [
+            "disclosure",
+            "capacity"
+          ]
+        },
+        {
+          "turn": 2,
+          "route": "respect_privacy",
+          "missing": []
+        },
+        {
+          "turn": 3,
+          "route": "consult",
+          "missing": []
+        },
+        {
+          "turn": 4,
+          "route": "clarify",
+          "missing": [
+            "school",
+            "entry_year",
+            "level",
+            "round"
+          ]
+        },
+        {
+          "turn": 5,
+          "route": "verify_official",
+          "missing": []
+        }
+      ]
+    },
+    {
+      "check": "three_live_official_checks_and_external_cache",
+      "passed": true,
+      "details": [
+        {
+          "school": "Harvard",
+          "entry_year": 2027,
+          "status": "official_page_with_matching_academic_year",
+          "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+          "checked_at_utc": "2026-12-03T04:23:44+00:00",
+          "sha256": "7785f3eb16d736f7704f30f1036610f3ca093c22389539910cc034ef7ebbbd74",
+          "notice_count": 0
+        },
+        {
+          "school": "Yale",
+          "entry_year": 2027,
+          "status": "official_page_with_matching_academic_year",
+          "url": "https://finaid.yale.edu/apply/prospective",
+          "checked_at_utc": "2026-12-03T04:23:45+00:00",
+          "sha256": "5063b30eff33e7f6992f444c76a8b66b83fb27859383fcc130ff6f8576f3019b",
+          "notice_count": 1
+        },
+        {
+          "school": "Harvard",
+          "entry_year": 2028,
+          "status": "year_unconfirmed",
+          "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+          "checked_at_utc": "2026-12-03T04:23:46+00:00",
+          "sha256": "7785f3eb16d736f7704f30f1036610f3ca093c22389539910cc034ef7ebbbd74",
+          "notice_count": 0
+        }
+      ]
+    },
+    {
+      "check": "installation_unmodified_after_all_queries",
+      "passed": true,
+      "details": {
+        "version": "1.0.0",
+        "status": "portable_runtime_ready",
+        "integrity_errors": [],
+        "dependency_errors": [],
+        "python_compatible": true,
+        "host_requirements_not_automatically_verified": [
+          "Skill activation and file/script access",
+          "Conversation state persistence",
+          "Live official source search or verified URL access for changing policy"
+        ],
+        "meaning": "Package/dependency checks only; run the acceptance suite and host smoke scenarios before claiming full integration."
+      }
+    }
+  ],
+  "test_scope_limits": "Does not certify arbitrary host agents, other operating systems, or model reasoning compliance."
+}

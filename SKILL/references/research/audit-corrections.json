@@ -1,0 +1,131 @@
+[
+  {
+    "id": "YF-1744829070-11177",
+    "before": {
+      "id": "YF-1744829070-11177",
+      "kind": "建议",
+      "topic": "亲子",
+      "summary": "强调亲子关系是申请基础，良好沟通促进有商有量，坚持兴趣并重视校内成绩。",
+      "quote": "",
+      "insight": "建立平等沟通机制，尊重孩子兴趣并鼓励坚持，同时确保校内GPA作为申请基石。",
+      "limit": "亲子关系改善需长期投入，非短期技巧。",
+      "quote_validation": "模型引文不连续或不存在，已清空，须复核",
+      "group": "YF",
+      "time": "2025-04-16 14:44",
+      "type": "text",
+      "text_sha256": "130ed412cce70e3e83b677b1763f30f9034b9bce39ae050c74294ac03793aeb6",
+      "method": "local-model-full-text"
+    },
+    "after": {
+      "id": "YF-1744829070-11177",
+      "kind": "转述",
+      "topic": "亲子",
+      "summary": "转发的分享家庭认为良好亲子沟通、尊重兴趣和校内成绩对其申请经历重要。",
+      "quote": "EC尊重孩子的喜好，鼓励其坚持不松懈。",
+      "insight": "该家庭分享申请季协商、尊重孩子活动兴趣的经验；只可作个案参考。",
+      "limit": "“分享4”是家长经验转述，不代表发言者本人经历或可推广因果。",
+      "group": "YF",
+      "time": "2025-04-16 14:44",
+      "type": "text",
+      "text_sha256": "130ed412cce70e3e83b677b1763f30f9034b9bce39ae050c74294ac03793aeb6",
+      "method": "local-model-full-text",
+      "review_status": "独立抽样发现问题后经原文核对修正"
+    }
+  },
+  {
+    "id": "YF-1757623187-14167",
+    "before": {
+      "id": "YF-1757623187-14167",
+      "kind": "转述",
+      "topic": "选校",
+      "summary": "引用他人观点：提交Common App后AO即开始审阅，无需等到官方截止日。",
+      "quote": "Admission Office 收到你的申请材料后就会开始Review的过程了，不是等到Official Deadline",
+      "insight": "尽早提交申请可让材料更早进入审阅队列。",
+      "limit": "这是群友观点，非官方承诺，实际审阅时间视工作量而定。",
+      "group": "YF",
+      "time": "2025-09-11 16:39",
+      "type": "appmsg",
+      "text_sha256": "2c56357facbed58519bcfb4c296552aa45329a3ba4e1c1fb956c30922a37d319",
+      "method": "local-model-full-text"
+    },
+    "after": {
+      "id": "YF-1757623187-14167",
+      "kind": "建议",
+      "topic": "文书",
+      "summary": "回复说提交 Common App 后才能开通 SlideRoom 交作品集；引用者另猜测招生审阅时间。",
+      "quote": "你交了common application, 才能开通SlideRoom去交portfolio",
+      "insight": "区分作品集平台开通条件与招生审阅开始时间；查询当年学校和平台官方说明。",
+      "limit": "群聊答复不证明招生办会提前审阅；具体学校和当年流程待核实。",
+      "group": "YF",
+      "time": "2025-09-11 16:39",
+      "type": "appmsg",
+      "text_sha256": "2c56357facbed58519bcfb4c296552aa45329a3ba4e1c1fb956c30922a37d319",
+      "method": "local-model-full-text",
+      "review_status": "独立抽样发现问题后经原文核对修正"
+    }
+  },
+  {
+    "id": "YF-1772148175-3959",
+    "before": {
+      "id": "YF-1772148175-3959",
+      "kind": "事实主张",
+      "topic": "活动",
+      "summary": "SSP学生需轮流写博客，日程安排紧凑，始终有任务。",
+      "quote": "SSP 的孩子们还轮流写blog, 反正是always something to do",
+      "insight": "SSP项目包含博客写作等额外任务，家长需预留时间支持孩子完成。",
+      "limit": "博客任务频率和形式可能随项目调整。",
+      "group": "YF",
+      "time": "2026-02-26 18:22",
+      "type": "text",
+      "text_sha256": "c2f46edfcfb90d33ee69d9419ee231536d5fb6ea12c8d9a6642493a909feb960",
+      "method": "local-model-full-text"
+    },
+    "after": {
+      "id": "YF-1772148175-3959",
+      "kind": "事实主张",
+      "topic": "活动",
+      "summary": "发言称 SSP 学生轮流写 blog，项目中持续有任务。",
+      "quote": "SSP 的孩子们还轮流写blog",
+      "insight": "了解项目日常任务和实际强度，具体安排应核对当年项目官方说明。",
+      "limit": "没有原文依据要求家长支持或参与项目任务。",
+      "group": "YF",
+      "time": "2026-02-26 18:22",
+      "type": "text",
+      "text_sha256": "c2f46edfcfb90d33ee69d9419ee231536d5fb6ea12c8d9a6642493a909feb960",
+      "method": "local-model-full-text",
+      "review_status": "独立抽样发现问题后经原文核对修正"
+    }
+  },
+  {
+    "id": "YF-1774655390-12188",
+    "before": {
+      "id": "YF-1774655390-12188",
+      "kind": "转述",
+      "topic": "选校",
+      "summary": "转述群友向群主报喜，暗示孩子也被斯坦福录取。",
+      "quote": "福妈，加我一个",
+      "insight": "",
+      "limit": "语境依赖，需结合上下文理解为录取报喜。",
+      "group": "YF",
+      "time": "2026-03-27 19:49",
+      "type": "appmsg",
+      "text_sha256": "d203dece7d045f3b060641bdb56a8693f03f838d9bb98b748275dd269e51272b",
+      "method": "local-model-full-text"
+    },
+    "after": {
+      "id": "YF-1774655390-12188",
+      "kind": "闲聊",
+      "topic": "其他",
+      "summary": "向引用消息中的群成员表示祝贺；这条及相邻消息未明确录取学校。",
+      "quote": "哇，恭喜恭喜！",
+      "insight": "",
+      "limit": "缺少具体录取背景，不推断学校或结果。",
+      "group": "YF",
+      "time": "2026-03-27 19:49",
+      "type": "appmsg",
+      "text_sha256": "d203dece7d045f3b060641bdb56a8693f03f838d9bb98b748275dd269e51272b",
+      "method": "local-model-full-text",
+      "review_status": "独立抽样发现问题后经原文核对修正"
+    }
+  }
+]

@@ -1,0 +1,517 @@
+[00:00:06.470] Hello everyone. Today uh I going to do a
+[00:00:06.480] brief introduction to the ACSL uh
+[00:00:09.599] because the new season 2025 and the 2026
+[00:00:13.120] already started. So if you don't know
+[00:00:16.080] what is ACSL, ACSL uh is stand for
+[00:00:19.359] American computer science league. Um
+[00:00:22.800] it's has a pretty long history. It first
+[00:00:25.199] started at 1978. At that time uh the
+[00:00:29.119] contest the format is mostly is like uh
+[00:00:31.840] onsite and in person and starting from
+[00:00:34.640] 2019 is switched to the online. So I
+[00:00:38.480] think this year is the seventh season
+[00:00:40.960] when they switch to online and the test
+[00:00:43.680] itself is what do we call the team
+[00:00:45.680] registration but is also mostly the
+[00:00:47.680] individual test. So what does that mean
+[00:00:50.000] essentially is uh you cannot register
+[00:00:53.039] directly with SECL uh as an individual.
+[00:00:56.800] There's just no such option. In order to
+[00:00:58.960] take the test you must register with a
+[00:01:01.760] team. The team normally can't be uh team
+[00:01:05.600] you know from your school club or it
+[00:01:08.000] could from like outside um agency.
+[00:01:12.479] Uh why it's also called individual test
+[00:01:15.200] because uh um the you
+[00:01:20.960] so the test has like two stage a regular
+[00:01:24.080] season and the final. So regular season
+[00:01:27.040] has like four four contest then during
+[00:01:30.320] the contest uh you accumulate the points
+[00:01:33.439] you accumulate points by your by by
+[00:01:35.360] yourself. Then like if uh if you
+[00:01:38.720] accumulate enough points you meet the
+[00:01:40.479] cutoff you will be invited into the
+[00:01:42.400] final which like you know uh so that
+[00:01:45.920] reason from that perspective this this
+[00:01:48.240] is a individual test because uh even
+[00:01:51.439] your team didn't do very well if you did
+[00:01:53.920] very well you know um you I mean from
+[00:01:56.399] the advance from the regular to the
+[00:01:58.799] final it's purely based on your own like
+[00:02:01.280] you know opponents okay we will see a
+[00:02:04.799] little bit more you later. Uh and the
+[00:02:07.680] test the collaboration is not allowed.
+[00:02:10.879] So um there's no some such thing like
+[00:02:14.000] the teamwork every contest you have to
+[00:02:16.959] complete thoroughly by yourself and also
+[00:02:19.680] with the recent year the rules you
+[00:02:21.760] cannot using any AI assistant the way to
+[00:02:25.040] you know help you to do the test. So um
+[00:02:30.720] organization take this one very
+[00:02:32.239] seriously. Then um they have you know
+[00:02:36.080] essentially the tool uh to detect
+[00:02:39.760] whether uh those like uh you know the
+[00:02:42.959] solution are too similar or solution is
+[00:02:45.440] copied from some resource directly from
+[00:02:47.920] online or the or the solution is
+[00:02:50.160] produced by the AI. So once you get
+[00:02:52.560] caught you will be disqualified
+[00:02:54.080] immediately. Okay. So the reason you
+[00:02:56.319] know this is very important you know uh
+[00:02:59.840] there's no collaboration
+[00:03:01.920] you cannot use a AI okay as I said uh
+[00:03:06.560] the one has two stage the regular season
+[00:03:10.080] is um the first contest start at the
+[00:03:13.280] like end of a uh October
+[00:03:17.680] then it's run until to like the later
+[00:03:20.400] May um so in the regular season you have
+[00:03:24.000] like four contest that then the final is
+[00:03:27.519] in the uh
+[00:03:30.640] like the memory weekend the Saturday you
+[00:03:33.280] know that's kind of like at the end of
+[00:03:35.440] the day um the contest using the hack
+[00:03:38.799] rank as a contest platform um so it's
+[00:03:42.879] purely online okay it's purely online
+[00:03:44.959] we're going to uh and uh for the
+[00:03:47.280] programming part uh Python Java C++
+[00:03:51.599] these are the three allowed language you
+[00:03:53.840] can use to you to as your programming.
+[00:03:57.120] Um
+[00:03:59.840] yeah and also um the contest has a
+[00:04:03.120] different division. Um
+[00:04:06.560] so it actually has like five different
+[00:04:09.920] division.
+[00:04:16.229] So senior, intermediate, junior,
+[00:04:16.239] classroom, elementary. So senior,
+[00:04:19.359] intermediate, junior, these three
+[00:04:20.880] division they have uh both programming
+[00:04:23.919] and the knowledge test. Classroom
+[00:04:26.160] division and the elementary only has the
+[00:04:28.320] knowledge test to does not have the
+[00:04:30.320] programming test. Okay. Then um as a
+[00:04:34.160] recommendation mostly junior division is
+[00:04:37.040] targeted for the middle school or even
+[00:04:39.120] you know like elementary
+[00:04:41.680] uh school and so the highest one you can
+[00:04:45.040] go to junior is like a grade nine
+[00:04:47.040] basically grade nine and and below
+[00:04:49.360] intermediate division and the senior
+[00:04:50.800] division are target to like mostly like
+[00:04:52.560] high school. Of course you can always
+[00:04:54.240] like jumping up the division but you
+[00:04:55.840] cannot jumping down the division. Okay.
+[00:04:58.479] So um
+[00:05:03.909] yeah so that's kind of like our
+[00:05:03.919] recommendation essentially
+[00:05:06.160] uh if if this is your first time you
+[00:05:09.280] know if you are like grade 11 12 we
+[00:05:11.759] recommend you go to senior if you are
+[00:05:13.680] like um grade 9 or 10 you can go to
+[00:05:16.320] intermediate if you like graded from you
+[00:05:18.560] know 5 to 8 we normally recommend you go
+[00:05:20.960] to junior of course like if you did it
+[00:05:23.199] in the last year and you did very well
+[00:05:25.759] you know then you probably should
+[00:05:26.880] considering moving upper one division
+[00:05:29.199] right so
+[00:05:32.560] yeah so this is what mean by individual
+[00:05:34.400] and the team uh first one is each
+[00:05:37.680] students can only join one team okay you
+[00:05:40.000] cannot join multiple team even they are
+[00:05:42.960] in different division you cannot do that
+[00:05:45.520] uh yeah so each in the regular season
+[00:05:48.320] each student accumulate points through
+[00:05:49.759] the four contest right if the total
+[00:05:51.680] points is above the cutoff and students
+[00:05:53.360] will be inviting to the final right
+[00:05:55.680] there's no team in the final contest
+[00:05:57.919] Right. But in the during the regular
+[00:06:00.240] season there is a team score. In each
+[00:06:03.199] division there was a two type of the you
+[00:06:05.280] know the division kind of like five
+[00:06:06.800] score and a three score. The five score
+[00:06:09.120] basically means um the team score will
+[00:06:12.319] be the sum of the top five students. If
+[00:06:14.639] the if the three score division then the
+[00:06:17.840] the team score will be the top three you
+[00:06:20.720] know students. And for the team size
+[00:06:24.639] that's also Oh yeah. Okay. So I think
+[00:06:28.560] for this season if you're in the five
+[00:06:31.120] score team your team has at at maximum
+[00:06:34.000] 10 people. If you in the three score
+[00:06:36.560] team your team has at at most six
+[00:06:38.639] people. Okay.
+[00:06:44.550] So then for the contest and the score
+[00:06:44.560] right as we said the regular season had
+[00:06:46.319] four contest. Uh each contest is has
+[00:06:49.440] like 12 points. Okay. So, um
+[00:06:55.600] you will basically have like in the in
+[00:06:58.560] the junior, intermediate and the senior
+[00:07:01.840] uh you have like each contest has two
+[00:07:04.560] parts. These two parts basically you can
+[00:07:07.680] think about is this is a two individ.
+[00:07:14.790] So the first one is the knowledge test.
+[00:07:14.800] Knowledge test you have like short six
+[00:07:16.560] short problem you have to finish like in
+[00:07:19.120] 30 minutes. Okay. It's a multiple choice
+[00:07:22.160] problem like one points for each. Then
+[00:07:26.080] the second uh then the other one is a
+[00:07:28.000] programming uh test. You you will given
+[00:07:30.639] like one programming problem you need to
+[00:07:33.039] finish in three days. Okay. So um there
+[00:07:36.880] will be like 12 12 test case six visible
+[00:07:40.479] test
+[00:07:42.160] case which is given for you to to debug
+[00:07:45.759] your code. Those six visible will not
+[00:07:48.160] counting at actual points. there will be
+[00:07:50.479] six like invisible like test those are
+[00:07:52.800] the actual one that's counting for the
+[00:07:54.319] points so for each contest you can get
+[00:07:56.800] like 12 points max um then I think from
+[00:08:01.520] last year the cutoff so so basically the
+[00:08:03.680] total you can get like 48 points I think
+[00:08:06.160] the cutoff for last year is like 28
+[00:08:08.080] points if you score like more than 28
+[00:08:10.800] you will be inviting into the final
+[00:08:13.520] final also has like the the two parts uh
+[00:08:18.000] the first part is essentially the
+[00:08:19.440] knowledge test you have like a 20
+[00:08:21.360] problem you need to finish in six you
+[00:08:23.520] know in in in one hour one points for
+[00:08:26.160] each. Then you will also have the
+[00:08:29.360] programming part you will give two
+[00:08:30.800] programming problem you need to finish
+[00:08:32.560] in three hours each programming test
+[00:08:35.360] will give you like 15 test case which
+[00:08:37.839] six are visible or five are visible 10
+[00:08:40.560] are invisible again five visible one are
+[00:08:43.120] given for you to debug not for you know
+[00:08:45.680] the actual counting the actual score one
+[00:08:47.440] of the 10 invisible one. Okay. So, um
+[00:08:52.800] yeah. So, a little bit more on the
+[00:08:55.760] regular test uh on on the regular one.
+[00:08:58.800] So, um
+[00:09:06.710] so this is the the schedule. So, you
+[00:09:06.720] basically can see for each contest you
+[00:09:09.360] will given a time window. For example,
+[00:09:11.600] you know, contest one starts at October
+[00:09:14.000] 20, finish at like January 11. So this
+[00:09:17.600] is the so basically October 20 is the
+[00:09:20.560] earliest you can get the contest one and
+[00:09:23.120] you need to finish before January 11. So
+[00:09:27.120] so you essentially during this 12 weeks
+[00:09:30.800] you will find the time where you want to
+[00:09:33.440] do the contest. Okay. So uh go back to
+[00:09:36.959] here.
+[00:09:39.120] What's happening is um when the test is
+[00:09:42.240] available contest manager will be able
+[00:09:44.880] to release the test to the students.
+[00:09:47.279] Once the test is released student will
+[00:09:49.680] receive two email okay two two email one
+[00:09:52.640] is for knowledge test the other one is
+[00:09:54.640] for the programming test. So inside the
+[00:09:57.279] email there will be a link the link to
+[00:10:00.080] the actual contest. Okay. Uh something
+[00:10:02.640] very important essentially is if if you
+[00:10:05.519] uh once you receive the email you can
+[00:10:07.600] decide when you want to start the test.
+[00:10:10.080] Uh what we mean by start test
+[00:10:12.000] essentially is when you're ready to take
+[00:10:13.839] take the test you can click the link.
+[00:10:16.399] The link will redirect you to the hack
+[00:10:18.160] rank actual test. Then you know once you
+[00:10:21.600] started knowledge test has to finish in
+[00:10:24.000] 30 minutes. programming has to finish in
+[00:10:26.560] in three day for the programming like uh
+[00:10:30.240] uh you don't really have to sit there
+[00:10:31.920] for the three whole days. you can like
+[00:10:33.680] login log out uh as long as you use the
+[00:10:37.040] same link provided in the uh contest
+[00:10:39.519] email right and uh uh one potential
+[00:10:42.720] issue is uh because server side they
+[00:10:46.320] need some way to to track this is from
+[00:10:48.880] you know if you log in and log out they
+[00:10:51.519] need to have a way to track they
+[00:10:53.360] basically using the browser cookie to
+[00:10:54.880] basically track like you are the same
+[00:10:56.320] person to you know to relog in so uh
+[00:10:59.519] when you find out like if you do like in
+[00:11:02.320] chrome or you're using like your Google
+[00:11:04.000] you know like Gmail most time it will be
+[00:11:06.560] fine we do observe in the past uh year
+[00:11:09.760] you know if you're using some other
+[00:11:11.120] browser potentially you will run into
+[00:11:12.880] some issue um yeah that's just something
+[00:11:16.320] be be aware but essentially for the
+[00:11:18.240] programming you you can like you know
+[00:11:21.279] for example you're working like three
+[00:11:22.560] hours and you feel tired then you can
+[00:11:24.320] you know log out take some rest and you
+[00:11:26.480] know when you recharge then you can
+[00:11:27.760] coming back right so that is but once
+[00:11:30.240] you started you have three day to
+[00:11:32.480] So that's basically is this. So this one
+[00:11:34.560] has to be combined with this. Then you
+[00:11:36.720] can see like for four contests each one
+[00:11:40.000] will have you know a relatively large
+[00:11:42.399] time window allow you to pick when you
+[00:11:44.399] can do the test. So from time
+[00:11:46.480] perspective it's very flexible. Um yeah
+[00:11:49.920] and also you you will basically do the
+[00:11:52.959] contest you know in you know in home and
+[00:11:55.760] and online.
+[00:11:58.959] Right.
+[00:12:00.720] So then uh this is are some of the topic
+[00:12:02.959] they will be tested in the uh short
+[00:12:05.519] problem for the knowledge test right. So
+[00:12:07.360] for example the contest one I think most
+[00:12:09.839] of one is are some like a computer uh
+[00:12:13.920] you know basic knowledge right like a
+[00:12:16.000] number system recursive function what
+[00:12:18.160] does the this program do and contest two
+[00:12:21.279] you know talk about the prefix infix
+[00:12:23.120] postfix notation then the bit string you
+[00:12:26.399] know flickering then the lisp you know
+[00:12:29.279] it's a functional programming language
+[00:12:31.519] they they give you a little bit idea
+[00:12:33.600] what it it can do and the contest 3 talk
+[00:12:36.639] a a little bit about the booting
+[00:12:37.760] algebra, a little bit about data
+[00:12:39.680] structure like uh Q stack uh you know um
+[00:12:44.240] binary binary search tree. Um then they
+[00:12:48.240] also talk about um FSA and regular
+[00:12:50.800] expression.
+[00:12:52.399] Uh basically FSA is like finite state
+[00:12:54.880] automatics
+[00:13:04.230] to a little bit about assembly language.
+[00:13:04.240] So um these are all like the fundamental
+[00:13:07.200] knowledge you know when if you do like
+[00:13:09.120] the uh computer science.
+[00:13:16.389] Yeah. So this is about the this is about
+[00:13:16.399] the schedule. Um so we do have some like
+[00:13:20.959] statistic uh I collected from the
+[00:13:23.279] official website you know like how many
+[00:13:26.160] people you know participate. So this one
+[00:13:28.240] this table listed you know in the past
+[00:13:30.560] six years uh how many people participate
+[00:13:33.600] in the contest and how many people are
+[00:13:36.000] actually qualified for the final. So uh
+[00:13:39.760] yeah previously the each contest only
+[00:13:42.959] have like 10 you know 10 uh 10 points so
+[00:13:46.480] at that time it's like total is like 40.
+[00:13:48.639] So I think the cut off is like 24. uh
+[00:13:51.360] it's just like starting from like last
+[00:13:52.959] year uh they added one you know they
+[00:13:56.000] added more problem into the contest so
+[00:13:58.320] the total become 48 so the cutff become
+[00:14:01.199] 28 so this should give you a idea you
+[00:14:04.800] know how many people how many people can
+[00:14:07.279] you know qualify for the final um then
+[00:14:10.800] this is and in in the final
+[00:14:14.639] if you do well you will get awarded uh
+[00:14:17.600] with like gold, silver and bronze and uh
+[00:14:20.720] you will get the certificate plus the
+[00:14:23.600] some some gift in the recent couple of
+[00:14:25.920] years it's all like Amazon gift card
+[00:14:28.000] right so I think gold will get like $75
+[00:14:30.480] you know silver get 50 bronze get 25 so
+[00:14:33.519] this is like the one we we calculate how
+[00:14:36.560] many people can can you know is actually
+[00:14:39.839] get award in in the final so that's like
+[00:14:42.240] from crook gold silver and the bronze
+[00:14:46.320] uh and also this one this table shows
+[00:14:49.120] the cutoff off for for each you know
+[00:14:53.279] award. You actually can see in final if
+[00:14:56.720] you want to get award is actually pretty
+[00:14:58.480] competitive. For example uh you know see
+[00:15:01.120] like uh in the for example in last year
+[00:15:05.279] in the senior in order to get the gold
+[00:15:07.839] you have to score like 39 or more which
+[00:15:10.480] means total points is like 40. So you
+[00:15:12.880] only can you know get one wrong right?
+[00:15:14.800] So um yeah so this is the cut off for
+[00:15:17.839] each like award
+[00:15:25.350] and uh this is like our team you know
+[00:15:25.360] did we did not do it in the first when
+[00:15:27.440] they do online so we only did in the
+[00:15:29.760] last five years and also in the first
+[00:15:31.040] year we did not participate in the
+[00:15:32.320] junior division. So this is like how
+[00:15:34.240] many people in our team like participate
+[00:15:37.040] in the regular and how many people
+[00:15:38.560] actually go to the final. Okay.
+[00:15:41.680] uh this is also how what we did how we
+[00:15:44.639] did in the final I mean generally we are
+[00:15:47.040] doing better and better right so that's
+[00:15:48.880] like um
+[00:15:52.560] yeah and if you want to register for
+[00:15:55.920] ACSL but you cannot find the team you
+[00:15:58.959] can you know uh this is where we can
+[00:16:01.440] help you basically is you join us we
+[00:16:04.240] will handle the team registration part
+[00:16:06.000] you don't have to worry about that part
+[00:16:08.000] um and we're also going to prepare you
+[00:16:10.639] we're also going to provide some like
+[00:16:12.320] preparation material um to help you to
+[00:16:16.079] prepare for the contest. This including
+[00:16:17.920] you know the first five uh you know past
+[00:16:21.040] five years contest paper and also we
+[00:16:24.079] have all the video tutorial to you know
+[00:16:26.880] for for those contest paper and also for
+[00:16:29.040] all the knowledge. Yeah, if you
+[00:16:31.839] interesting please you know this is my
+[00:16:34.079] contact you know you can email us or you
+[00:16:36.639] can uh find us on the chat. Um yeah.
+[00:16:41.199] Okay. Um
+[00:16:44.000] okay. Uh finally let me show you
+[00:16:46.160] something else which is this. So this is
+[00:16:48.079] the actual website you can go there. See
+[00:16:50.880] and uh one thing I want to show you
+[00:16:53.040] essentially is the this is the score. Uh
+[00:16:55.759] this is score like leaderboard you know.
+[00:16:59.440] Yeah. Um
+[00:17:12.390] yeah. So um there is a one like uh
+[00:17:12.400] I think there was a one
+[00:17:20.309] yeah there was a one sample test let's
+[00:17:20.319] try it okay so so once you go here so
+[00:17:24.400] basically the sample test basically show
+[00:17:26.480] you the hack rank you know the platform
+[00:17:28.720] we're going to say okay let's try the
+[00:17:30.080] sample test okay so okay so you can see
+[00:17:34.720] okay so this is the hack rank platform
+[00:17:36.880] so your actual um contest will be look
+[00:17:40.320] very similar like this. Okay. So this
+[00:17:43.600] one shows you okay the first one is a
+[00:17:45.840] multiple choice problem right so like so
+[00:17:49.360] essentially is this is what you do for
+[00:17:51.520] the for the for the short right so for
+[00:17:54.160] example this one which one uh which the
+[00:17:56.400] following data structure can erase item
+[00:17:59.280] from it beginning or it end in 01 time
+[00:18:04.480] okay
+[00:18:06.559] so this one is like you know if you know
+[00:18:09.760] that's like good the is the dq because
+[00:18:12.160] you know that's So basically you can
+[00:18:14.799] pick the answer then you can say uh so
+[00:18:17.200] you see once you pick it it's getting
+[00:18:18.720] save then you can say continue right so
+[00:18:21.919] so this is the second part which is the
+[00:18:23.760] you know one of the coding problem I
+[00:18:25.600] mean in the actual context these two are
+[00:18:27.440] totally separate you know independent
+[00:18:30.000] you can there's no dependency on on the
+[00:18:33.360] these two which means you can do
+[00:18:35.360] whichever one first uh but but for the
+[00:18:37.760] sample test they just show you the the
+[00:18:40.240] actual like uh you know the um
+[00:18:49.190] the environment, right? So that's
+[00:18:49.200] basically this, right?
+[00:18:52.559] Okay.
+[00:18:57.590] So this basically is a programming
+[00:18:57.600] problem. So um you see you don't in the
+[00:19:02.799] program problem normally you'll be
+[00:19:04.080] you'll be asking to implement a method,
+[00:19:06.559] right? You know, so this is the one you
+[00:19:08.720] need to implement. they have some like a
+[00:19:11.760] pre uh coded one normally that's the
+[00:19:14.720] part handling the IO like handling the
+[00:19:17.039] input and output right so uh
+[00:19:27.350] yeah so basically this one say okay give
+[00:19:27.360] a number if this is a
+[00:19:44.470] so I guess
+[00:19:44.480] okay yeah you can see here one thing is
+[00:19:47.760] you can uh select which one you want to
+[00:19:50.720] use I mean in the actual context you can
+[00:19:52.880] only do like C++
+[00:19:55.200] Python and the Java right so for example
+[00:19:57.679] you know suppose let's pick Java 8 right
+[00:20:00.640] so
+[00:20:15.430] Okay. So, for example,
+[00:20:15.440] I guess we want to uh
+[00:20:30.789] so suppose let's do this one. So, okay.
+[00:20:30.799] So basically is if
+[00:20:33.520] it's a multiple of both three and uh
+[00:20:36.799] basically is if I
+[00:20:40.720] = to zero
+[00:20:43.360] and
+[00:21:19.110] um is a multiple of three but not you
+[00:21:19.120] know if this guy is
+[00:21:22.640] so
+[00:21:47.990] In this case, we want to output, you
+[00:21:48.000] know, um,
+[00:22:51.430] We just want to print I
+[00:22:51.440] okay so uh yeah so this is just quickly
+[00:22:54.720] code this one let's we can try this one
+[00:22:57.039] out so you can say uh run the code so it
+[00:23:01.520] will be
+[00:23:03.360] yeah so this is like
+[00:23:06.159] uh
+[00:23:16.070] that's interesting See?
+[00:23:16.080] Oh, because I forgot to print the line
+[00:23:17.760] here. Yeah. Okay, that makes sense.
+[00:23:20.240] Okay, that's wonderful again.
+[00:23:27.029] Oh, yeah. Okay. So, you see now this
+[00:23:27.039] should give me the expected result,
+[00:23:29.200] right? So, you can uh you can test you
+[00:23:31.360] can also you know see here you can uh
+[00:23:34.960] pass your own like input to test, right?
+[00:23:38.480] And also I think you can run tests. So,
+[00:23:41.360] this is where you run all the test case.
+[00:23:43.919] So you see uh so you see in this case
+[00:23:47.360] like uh you know you have two test you
+[00:23:49.840] have three test case you can see the
+[00:23:51.520] input and output uh there's no lock sign
+[00:23:54.799] right there's no lock the lock one is
+[00:23:56.559] the uh invisible one so in the actual
+[00:23:59.280] contest the one with the lock is the one
+[00:24:02.080] you actually you know um we're counting
+[00:24:05.280] the points right so uh for example if I
+[00:24:09.520] suppose I try to make some
+[00:24:12.320] let's say
+[00:24:17.990] how can I make some okay so suppose I'm
+[00:24:18.000] I I made some you know yeah so okay so
+[00:24:21.679] suppose I remove that so this should
+[00:24:23.760] give me the wrong result right so if you
+[00:24:25.440] do wrong test
+[00:24:28.320] um
+[00:24:30.320] oh well it fail all the it fail all the
+[00:24:33.360] you know test let me see whether I can
+[00:24:36.080] there's a way I can only fill some test
+[00:24:40.000] um
+[00:24:41.600] anyway Um essentially it's like
+[00:24:49.669] you do this one you can actually know
+[00:24:49.679] which one actually pass which one you
+[00:24:51.279] did not pass. Okay. So this is like if
+[00:24:54.799] everything is good you can do the submit
+[00:24:57.120] right. So this why this is so slow. Oh
+[00:25:00.880] yeah. Okay. Yeah then you can do submit.
+[00:25:04.559] So
+[00:25:06.400] um
+[00:25:08.159] yeah then eventually after you finish
+[00:25:10.159] everything you can do submit test right
+[00:25:12.720] so um
+[00:25:15.120] yeah so this is basically uh show you
+[00:25:19.039] what's the test environment going to
+[00:25:21.039] look like okay
+[00:25:24.000] again I personally think this is a very
+[00:25:25.840] good uh contest uh for a couple reason
+[00:25:29.200] one is like for the junior division like
+[00:25:32.000] that's you know for most like
+[00:25:34.880] a beginner uh you know uh the coding
+[00:25:38.960] beginner you know it's very good it's
+[00:25:40.480] like you know it's you you learn some
+[00:25:42.880] coding you also have a place you can
+[00:25:45.919] practice you can know what you need to
+[00:25:47.919] learn right for the intermediate and the
+[00:25:50.720] senior division like if you are in high
+[00:25:53.120] school you're doing like APCSA this is
+[00:25:56.080] the perfect you know um like you know
+[00:26:00.080] practice uh for you you know like while
+[00:26:03.919] while you're learning the APCSA, you can
+[00:26:06.799] try the test here, right? So, uh yeah.
+[00:26:11.200] Uh yeah, the new season start. Um I'm
+[00:26:14.159] looking forward, you know, more people
+[00:26:15.919] to, you know, come to the test. Uh you
+[00:26:18.320] know, coming to join this. If you need
+[00:26:20.640] any help, you know, you know, here's how
+[00:26:22.480] you can contact us. Okay. Thank you.
