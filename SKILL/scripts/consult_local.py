@@ -65,8 +65,13 @@ def consult(question, endpoint=None, model=None, facts=None, session=None, inten
     headers={'Content-Type':'application/json'}
     api_key=os.environ.get('CONSULTANT_API_KEY')
     if api_key:headers['Authorization']='Bearer '+api_key
+    # Qwen3-compatible servers may spend the entire budget on hidden reasoning
+    # unless this template option is explicit.  The consultant's evidence and
+    # safety rules are already in the system prompt; reserve the budget for the
+    # user-visible answer and reject any still-truncated response below.
     payload={'model':model,'messages':[{'role':'system','content':text},*messages],
-             'temperature':0,'max_tokens':2200}
+             'temperature':0,'max_tokens':3200,
+             'chat_template_kwargs':{'enable_thinking':False}}
     request=urllib.request.Request(request_url,data=json.dumps(payload).encode('utf8'),headers=headers)
     with urllib.request.urlopen(request,timeout=180) as response:
         data=json.load(response)

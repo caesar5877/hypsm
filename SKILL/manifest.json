@@ -247,7 +247,7 @@
     "references/websites/snapshots/talenthotbed.com/e903c4d27ad1852b.txt": "ae98fa3bd42524ca89dc6962aca2a63dc264b93a2620205268441b8eae1e8640",
     "references/websites/talenthotbed.com.md": "7254c4dd0e69ca75a898afd419b3a5d72621ff2d672ef5176cd3ad198040babd",
     "requirements.txt": "bfe0c5410b044391915a2f3cfb0ed17200166ed434c94d7067b625895d8b626f",
-    "scripts/consult_local.py": "fdd72ff0265eca1ed98fd6d4c046dd6f0756d8032dd99d545ff3e819299b57bb",
+    "scripts/consult_local.py": "2e4fc8a89cbf995020fc9207f617228ba27ee808559bdedf8101a3810c4bcfb7",
     "scripts/doctor.py": "80cc2da9fb63688dd2d45aa7e0dc32f2970c5e556fbe9f133aca56d2df77c502",
     "scripts/portable_runtime.py": "2be08d6daf711113902bffde70c6c3d34d738a1be87ed6357f11013c34a5ff57",
     "scripts/search_sources.py": "488db2786d59d51ecdde0832aeb1f19c7ed4d4b4edcabecfa5d2f63df742863d",
